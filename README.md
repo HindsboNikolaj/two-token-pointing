@@ -6,7 +6,7 @@ Code and stored results for *Low-Cost Post-Training for Faster Pointing in Gener
 
 **Authors:** Nikolaj Hindsbo, Tony Lei, Sina Ehsani, Bhanu Pallakonda, Dakshi Goel, Prag Mishra  
 
-**Paper:** [arXiv:<ARXIV_ID>](https://arxiv.org/abs/<ARXIV_ID>) · [Citation](#citation)
+**Paper:** [PDF](paper/paper.pdf) · [arXiv:<ARXIV_ID>](https://arxiv.org/abs/<ARXIV_ID>) · [Citation](#citation)
 
 The method teaches a vision-language model to write a point as two dedicated coordinate tokens on a 0–1000 grid, one token per axis. It uses a low-rank adapter and a Gaussian training target. A decoding rule smooths coordinate probabilities and decides when to stop. Self-replay adds one more training epoch on the released model's own answers to restore general skills after pointing fine-tuning.
 
