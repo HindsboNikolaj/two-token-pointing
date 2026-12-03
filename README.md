@@ -12,6 +12,21 @@ The method teaches a vision-language model to write a point as two dedicated coo
 
 Trained adapters are not part of this release yet. <!-- ADAPTERS: Hugging Face links go here once their release is approved (PLAN.md). -->
 
+## Which models can you train?
+
+Any vision-language model that already points. Most current generalists locate objects well; they just spell each coordinate out in digits inside JSON. The adapter does not teach pointing. It teaches a shorter way to write a point the model already knows.
+
+**Tested:** Gemma 4 E2B and E4B, Qwen3.5-2B and 9B.
+
+**Check a new model in two minutes:** run the base model with `point: <object>` on a few of your images. If the coordinates land on the objects, it is a good candidate.
+
+**What the model needs:**
+- a tokenizer you can extend with 1,001 new tokens (one per grid value, 0–1000)
+- LoRA support in Hugging Face `transformers` / `peft`
+- a chat template (the prompt is always `point: <target>`)
+
+**If your model uses another scale** (0–1, 0–100 or pixels), you may need a different conversion. Converting the training targets to the 0–1000 grid is the simplest option; the adapter then also learns the rescaling. Pixel coordinates are unlikely in 2026 models, but if yours uses them, work out how its pixels map to the grid first (image resizing and padding change it). We have not tested these cases.
+
 ## Set up
 
 ```bash
