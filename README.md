@@ -127,4 +127,4 @@ The paper's supplementary material gives the full training recipe, benchmark gra
 
 ## Licence
 
-The code is released under <LICENCE: proposed Apache-2.0, not yet decided; see LICENSE>. Source datasets and base models keep their own terms; check each before use.
+MIT for the code; see [LICENSE](LICENSE). Source datasets and base models keep their own licences.
