@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="838" height="218" viewBox="0 0 838 218" role="img" aria-label="The point (291, 611) written as JSON text takes 16 output tokens; written as two coordinate tokens it takes 3.">
+<svg xmlns="http://www.w3.org/2000/svg" width="838" height="171" viewBox="0 0 838 171" role="img" aria-label="The point (291, 611) written as JSON text takes 16 output tokens; written as two coordinate tokens it takes 3.">
 <style>.m{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s{font:14px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.b{font:600 15px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.n{font:700 22px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}.c{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.l{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#57606a}</style>
-<rect width="838" height="218" fill="#ffffff"/>
+<rect width="838" height="171" fill="#ffffff"/>
 <text x="16" y="38" class="b">JSON text</text><text x="16" y="56" class="l">digits inside JSON</text>
 <text x="16" y="108" class="b">Coordinate tokens</text><text x="16" y="126" class="l">one token per axis</text>
 <rect x="196.0" y="26" width="24.0" height="30" rx="4" fill="#e6e9ef"/>
@@ -43,12 +43,10 @@
 <text x="406.7" y="116" text-anchor="middle" class="m" fill="#ffffff">end</text>
 <text x="767.6" y="48" text-anchor="end" class="n" fill="#1f2328">16</text><text x="775.6" y="48" class="s">tokens</text>
 <text x="767.6" y="118" text-anchor="end" class="n" fill="#1f6feb">3</text><text x="775.6" y="118" class="s">tokens</text>
-<text x="16" y="160" class="c">Qwen3.5-2B tokenizer, JSON in the form our JSON fine-tune writes: 13 tokens for the point, 3 for brackets and end.</text>
-<text x="16" y="182" class="c">Each further point: 13 tokens as JSON, 2 as coordinate tokens (Table 4). Released models write more (Figure 1).</text>
-<rect x="16" y="197" width="12" height="12" rx="2" fill="#1f6feb"/>
-<text x="34" y="208" class="l">coordinate</text>
-<rect x="126" y="197" width="12" height="12" rx="2" fill="#e6e9ef" stroke="#afb8c1"/>
-<text x="144" y="208" class="l">formatting</text>
-<rect x="236" y="197" width="12" height="12" rx="2" fill="#57606a"/>
-<text x="254" y="208" class="l">end of answer</text>
+<rect x="16" y="150" width="12" height="12" rx="2" fill="#1f6feb"/>
+<text x="34" y="161" class="l">coordinate</text>
+<rect x="126" y="150" width="12" height="12" rx="2" fill="#e6e9ef" stroke="#afb8c1"/>
+<text x="144" y="161" class="l">formatting</text>
+<rect x="236" y="150" width="12" height="12" rx="2" fill="#57606a"/>
+<text x="254" y="161" class="l">end of answer</text>
 </svg>
