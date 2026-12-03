@@ -1,0 +1,79 @@
+{
+  "name": "two-token-pointing",
+  "seed": 20261111,
+  "train": 49990,
+  "val": 5555,
+  "by_split_source": {
+    "train": {
+      "pixmo/points": 32032,
+      "coco2017/unified": 4993,
+      "refcoco/refcocoplus_unc": 3000,
+      "refcoco/refcoco_unc": 3000,
+      "refcoco/refcocog_umd": 3000,
+      "fsc147/train": 2086,
+      "cocount/train": 1879
+    },
+    "val": {
+      "pixmo/points": 3550,
+      "coco2017/unified": 555,
+      "refcoco/refcoco_unc": 334,
+      "refcoco/refcocoplus_unc": 333,
+      "refcoco/refcocog_umd": 333,
+      "fsc147/train": 245,
+      "cocount/train": 205
+    }
+  },
+  "id_list_sha256": {
+    "train": "d0a0626a9b9bb2459c6c2d512ec35ac6e0998a44a0f3021b4c36386605439b41",
+    "val": "faada678a6b6b75ee76d659de9ab4c541aa0777beef3278668c50d5f0d428ac1",
+    "all": "f734b705043c7a073145741beeee221ac6714e99290e2aae21869636b531aa21"
+  },
+  "checks": {
+    "shared_groups_train_val": 0,
+    "evaluation_photo_hits": 0,
+    "duplicate_photo_hits": 0,
+    "repeated_ids": 0
+  },
+  "selection": {
+    "quotas": {
+      "train": {
+        "absent": 5000,
+        "ref": 9000,
+        "rest": 36000
+      },
+      "val": {
+        "absent": 556,
+        "ref": 1000,
+        "rest": 4000
+      }
+    },
+    "allocation": {
+      "train": {
+        "alloc": {
+          "refcoco/refcoco_unc": 3000,
+          "refcoco/refcocoplus_unc": 3000,
+          "refcoco/refcocog_umd": 3000,
+          "cocount/train": 1879,
+          "fsc147/train": 2086,
+          "pixmo/points": 32035
+        },
+        "absent": 5000
+      },
+      "val": {
+        "alloc": {
+          "refcoco/refcoco_unc": 334,
+          "refcoco/refcocoplus_unc": 333,
+          "refcoco/refcocog_umd": 333,
+          "cocount/train": 205,
+          "fsc147/train": 245,
+          "pixmo/points": 3550
+        },
+        "absent": 556
+      }
+    }
+  },
+  "files_sha256": {
+    "train.jsonl": "5587df05e04fe433ea1aa2b58bdf2ec679e4227e0a6ccdb7034ad1f91fa16661",
+    "val.jsonl": "0b7c7a95e09d8c9ad02aeb5d4d6047e92ca2ef13fb36fa13cedd48f78bad9aee"
+  }
+}

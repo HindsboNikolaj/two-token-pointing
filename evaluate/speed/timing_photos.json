@@ -1,0 +1,683 @@
+{
+ "size": [
+  1024,
+  768
+ ],
+ "seed": 20261113,
+ "rows": [
+  {
+   "src": "coco",
+   "file": "000000491613.jpg",
+   "target": "the zebra",
+   "count": 1,
+   "bucket": "1",
+   "id": "p00",
+   "payload": "p00.jpg",
+   "scaled_wh": [
+    576,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000222825.jpg",
+   "target": "the oven",
+   "count": 1,
+   "bucket": "1",
+   "id": "p01",
+   "payload": "p01.jpg",
+   "scaled_wh": [
+    512,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000369037.jpg",
+   "target": "the bottle",
+   "count": 1,
+   "bucket": "1",
+   "id": "p02",
+   "payload": "p02.jpg",
+   "scaled_wh": [
+    510,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000306733.jpg",
+   "target": "the sink",
+   "count": 1,
+   "bucket": "1",
+   "id": "p03",
+   "payload": "p03.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "8043578217_1626613abf_z.jpg",
+   "target": "where firefighters might obtain water",
+   "count": 1,
+   "bucket": "1",
+   "id": "p04",
+   "payload": "p04.jpg",
+   "scaled_wh": [
+    768,
+    768
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "A612_Nottingham_Road_at_Thurgarton_-_geograph.org.uk_-_4879825.jpg",
+   "target": "the house on the left",
+   "count": 1,
+   "bucket": "1",
+   "id": "p05",
+   "payload": "p05.jpg",
+   "scaled_wh": [
+    1024,
+    639
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "ruddy-turnstone-1.webp",
+   "target": "the object below the bird",
+   "count": 1,
+   "bucket": "1",
+   "id": "p06",
+   "payload": "p06.jpg",
+   "scaled_wh": [
+    1024,
+    696
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "827d694e-c4e9-41bf-b15e-eaaa2c082da5.png",
+   "target": "where the road might be under repair",
+   "count": 1,
+   "bucket": "1",
+   "id": "p07",
+   "payload": "p07.jpg",
+   "scaled_wh": [
+    1024,
+    512
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000422998.jpg",
+   "target": "every bottle",
+   "count": 2,
+   "bucket": "2",
+   "id": "p08",
+   "payload": "p08.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000464522.jpg",
+   "target": "every dog",
+   "count": 2,
+   "bucket": "2",
+   "id": "p09",
+   "payload": "p09.jpg",
+   "scaled_wh": [
+    593,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000479126.jpg",
+   "target": "every person",
+   "count": 2,
+   "bucket": "2",
+   "id": "p10",
+   "payload": "p10.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000356424.jpg",
+   "target": "every cup",
+   "count": 2,
+   "bucket": "2",
+   "id": "p11",
+   "payload": "p11.jpg",
+   "scaled_wh": [
+    576,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000042178.jpg",
+   "target": "every train",
+   "count": 3,
+   "bucket": "3",
+   "id": "p12",
+   "payload": "p12.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000319935.jpg",
+   "target": "every chair",
+   "count": 3,
+   "bucket": "3",
+   "id": "p13",
+   "payload": "p13.jpg",
+   "scaled_wh": [
+    1024,
+    637
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000330790.jpg",
+   "target": "every elephant",
+   "count": 3,
+   "bucket": "3",
+   "id": "p14",
+   "payload": "p14.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000446651.jpg",
+   "target": "every person",
+   "count": 3,
+   "bucket": "3",
+   "id": "p15",
+   "payload": "p15.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000561889.jpg",
+   "target": "every carrot",
+   "count": 4,
+   "bucket": "4",
+   "id": "p16",
+   "payload": "p16.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000065350.jpg",
+   "target": "every bicycle",
+   "count": 4,
+   "bucket": "4",
+   "id": "p17",
+   "payload": "p17.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000121744.jpg",
+   "target": "every tennis racket",
+   "count": 4,
+   "bucket": "4",
+   "id": "p18",
+   "payload": "p18.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000534605.jpg",
+   "target": "every motorcycle",
+   "count": 4,
+   "bucket": "4",
+   "id": "p19",
+   "payload": "p19.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000231879.jpg",
+   "target": "every person",
+   "count": 5,
+   "bucket": "5-6",
+   "id": "p20",
+   "payload": "p20.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000385719.jpg",
+   "target": "every book",
+   "count": 6,
+   "bucket": "5-6",
+   "id": "p21",
+   "payload": "p21.jpg",
+   "scaled_wh": [
+    1024,
+    674
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000108253.jpg",
+   "target": "every pizza",
+   "count": 5,
+   "bucket": "5-6",
+   "id": "p22",
+   "payload": "p22.jpg",
+   "scaled_wh": [
+    576,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000032901.jpg",
+   "target": "every bottle",
+   "count": 6,
+   "bucket": "5-6",
+   "id": "p23",
+   "payload": "p23.jpg",
+   "scaled_wh": [
+    900,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000147729.jpg",
+   "target": "every person",
+   "count": 9,
+   "bucket": "7-9",
+   "id": "p24",
+   "payload": "p24.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000157390.jpg",
+   "target": "every broccoli",
+   "count": 7,
+   "bucket": "7-9",
+   "id": "p25",
+   "payload": "p25.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000057150.jpg",
+   "target": "every backpack",
+   "count": 9,
+   "bucket": "7-9",
+   "id": "p26",
+   "payload": "p26.jpg",
+   "scaled_wh": [
+    576,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000435081.jpg",
+   "target": "every sandwich",
+   "count": 9,
+   "bucket": "7-9",
+   "id": "p27",
+   "payload": "p27.jpg",
+   "scaled_wh": [
+    768,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000031322.jpg",
+   "target": "every boat",
+   "count": 11,
+   "bucket": "10-11",
+   "id": "p28",
+   "payload": "p28.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000500478.jpg",
+   "target": "every chair",
+   "count": 11,
+   "bucket": "10-11",
+   "id": "p29",
+   "payload": "p29.jpg",
+   "scaled_wh": [
+    395,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000322211.jpg",
+   "target": "every donut",
+   "count": 11,
+   "bucket": "10-11",
+   "id": "p30",
+   "payload": "p30.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000235778.jpg",
+   "target": "every kite",
+   "count": 10,
+   "bucket": "10-11",
+   "id": "p31",
+   "payload": "p31.jpg",
+   "scaled_wh": [
+    1024,
+    539
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000482275.jpg",
+   "target": "every cake",
+   "count": 12,
+   "bucket": "12-13",
+   "id": "p32",
+   "payload": "p32.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000533816.jpg",
+   "target": "every person",
+   "count": 13,
+   "bucket": "12-13",
+   "id": "p33",
+   "payload": "p33.jpg",
+   "scaled_wh": [
+    1024,
+    682
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000308328.jpg",
+   "target": "every suitcase",
+   "count": 13,
+   "bucket": "12-13",
+   "id": "p34",
+   "payload": "p34.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000073326.jpg",
+   "target": "every bottle",
+   "count": 12,
+   "bucket": "12-13",
+   "id": "p35",
+   "payload": "p35.jpg",
+   "scaled_wh": [
+    1024,
+    768
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "0_fnjpT5ems_vnIrP0.jpg",
+   "target": "all the birds",
+   "count": 17,
+   "bucket": "14-21",
+   "id": "p36",
+   "payload": "p36.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "standard_compressed_DSC_0485.jpeg",
+   "target": "all the bottles labeled with words",
+   "count": 19,
+   "bucket": "14-21",
+   "id": "p37",
+   "payload": "p37.jpg",
+   "scaled_wh": [
+    1024,
+    680
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "8fcf5c40-nike-epa-030425.webp",
+   "target": "all the shoes",
+   "count": 21,
+   "bucket": "14-21",
+   "id": "p38",
+   "payload": "p38.jpg",
+   "scaled_wh": [
+    1024,
+    640
+   ]
+  },
+  {
+   "src": "pointarena",
+   "file": "50511156417_e60b0b8a52_b.jpg",
+   "target": "all fish",
+   "count": 14,
+   "bucket": "14-21",
+   "id": "p39",
+   "payload": "p39.jpg",
+   "scaled_wh": [
+    1024,
+    534
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "src": "coco",
+   "file": "000000226984.jpg",
+   "target": "every wine glass",
+   "count": 3,
+   "id": "w0",
+   "payload": "w0.jpg",
+   "scaled_wh": [
+    1024,
+    683
+   ]
+  },
+  {
+   "src": "coco",
+   "file": "000000565776.jpg",
+   "target": "the potted plant",
+   "count": 1,
+   "id": "w1",
+   "payload": "w1.jpg",
+   "scaled_wh": [
+    1024,
+    674
+   ]
+  }
+ ],
+ "orders": [
+  [
+   "p33",
+   "p09",
+   "p02",
+   "p12",
+   "p16",
+   "p17",
+   "p18",
+   "p19",
+   "p31",
+   "p00",
+   "p03",
+   "p24",
+   "p13",
+   "p36",
+   "p20",
+   "p35",
+   "p37",
+   "p01",
+   "p05",
+   "p14",
+   "p28",
+   "p32",
+   "p23",
+   "p26",
+   "p38",
+   "p15",
+   "p34",
+   "p11",
+   "p30",
+   "p21",
+   "p07",
+   "p08",
+   "p39",
+   "p10",
+   "p29",
+   "p04",
+   "p22",
+   "p25",
+   "p06",
+   "p27"
+  ],
+  [
+   "p37",
+   "p11",
+   "p07",
+   "p29",
+   "p30",
+   "p08",
+   "p09",
+   "p38",
+   "p13",
+   "p17",
+   "p33",
+   "p02",
+   "p14",
+   "p21",
+   "p34",
+   "p39",
+   "p31",
+   "p04",
+   "p16",
+   "p28",
+   "p27",
+   "p20",
+   "p15",
+   "p22",
+   "p32",
+   "p00",
+   "p01",
+   "p19",
+   "p06",
+   "p18",
+   "p36",
+   "p25",
+   "p23",
+   "p26",
+   "p10",
+   "p24",
+   "p35",
+   "p05",
+   "p12",
+   "p03"
+  ],
+  [
+   "p15",
+   "p03",
+   "p31",
+   "p06",
+   "p29",
+   "p27",
+   "p35",
+   "p28",
+   "p32",
+   "p36",
+   "p11",
+   "p10",
+   "p12",
+   "p21",
+   "p24",
+   "p05",
+   "p04",
+   "p39",
+   "p00",
+   "p25",
+   "p23",
+   "p37",
+   "p07",
+   "p01",
+   "p16",
+   "p13",
+   "p22",
+   "p02",
+   "p19",
+   "p18",
+   "p20",
+   "p34",
+   "p30",
+   "p17",
+   "p08",
+   "p09",
+   "p14",
+   "p26",
+   "p38",
+   "p33"
+  ]
+ ]
+}

@@ -1,0 +1,24 @@
+% Table S9, generated from results.json by make_supplement_table.py
+\begin{table}[t]
+\centering\small
+\begin{tabular}{llrccc}
+\toprule
+Model & Answer & Rows & 1 ep. & 2 ep. & 3 ep. \\
+\midrule
+Qwen3.5-2B & Coord. & 4,999 & 19.3 &  &  \\
+Qwen3.5-2B & Coord. & 14,997 & 54.5 & 64.7 &  \\
+Qwen3.5-2B & Coord. & 49,990 & 68.0 & 69.4 & 70.1 \\
+Qwen3.5-2B & Coord. & 100,000 & 71.5 &  &  \\
+Qwen3.5-2B & JSON & 4,999 & 68.8 &  &  \\
+Qwen3.5-2B & JSON & 14,997 & 70.8 &  &  \\
+Qwen3.5-2B & JSON & 49,990 & 71.0 &  &  \\
+Gemma 4 E2B & Coord. & 49,990 & 54.7 & 60.5 & 64.3 \\
+Gemma 4 E2B & Coord. & 75,000 & 57.8 &  &  \\
+Gemma 4 E2B & Coord. & 100,000 & 60.9 &  &  \\
+Gemma 4 E4B & Coord. & 49,990 & 61.3 & 70.5 & 71.2 \\
+Qwen3.5-9B & Coord. & 49,990 & 78.4 & 79.5 & 78.9 \\
+\bottomrule
+\end{tabular}
+\caption{More rows help more than more epochs: Qwen3.5-2B reaches 71.5 with 100,000 rows in one epoch, against 70.1 with 49,990 rows over three. PointArena accuracy (\%) by training rows and epochs; examples seen = rows $\times$ epochs. Coordinate-token runs use our decoding scheme; JSON runs decode greedily. Released models: Gemma 4 E2B 45.9, E4B 59.2, Qwen3.5-2B 57.2, Qwen3.5-9B 74.4.}
+\label{tab:s-seen}
+\end{table}

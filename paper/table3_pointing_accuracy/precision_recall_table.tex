@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\ifdefined\prtable\else\newsavebox{\prtable}\fi
+\sbox{\prtable}{\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Answer & PointArena & PixMo & \begin{tabular}[b]{@{}r@{}}COCO\\absent\end{tabular} & F1 \\
+\midrule
+\logoG Gemma~4 E2B & Released & 45.9 & 30.2 & 4.4 & 35.2 \\
+ & JSON, 1 ep. & 62.0 & \textbf{55.8} & 90.2 & 60.2 \\
+ & Coord., 1 ep. & 54.7 & 44.5 & \textbf{96.2} & 56.4 \\
+ & Coord., 3 ep. & \textbf{64.3} & 55.1 & 93.4 & \textbf{63.2} \\
+\addlinespace[2pt]
+\logoG Gemma~4 E4B & Released & 59.2 & 42.8 & 51.0 & 51.4 \\
+ & JSON, 1 ep. & \textbf{71.9} & 59.6 & 87.6 & \textbf{69.3} \\
+ & Coord., 1 ep. & 61.3 & 47.5 & \textbf{94.0} & 60.4 \\
+ & Coord., 3 ep. & 71.2 & \textbf{62.2} & 90.4 & 69.2 \\
+\addlinespace[2pt]
+\logoQ Qwen3.5-2B & Released & 57.2 & 42.6 & 88.2 & 57.0 \\
+ & JSON, 1 ep. & \textbf{71.0} & \textbf{55.0} & 91.6 & 69.2 \\
+ & Coord., 1 ep. & 68.0 & 52.3 & \textbf{97.6} & 67.7 \\
+ & Coord., 3 ep. & 70.1 & 53.0 & 97.2 & \textbf{69.5} \\
+\addlinespace[2pt]
+\logoQ Qwen3.5-9B & Released & 74.4 & 58.5 & 59.6 & 66.0 \\
+ & JSON, 1 ep. & \textbf{80.2} & \textbf{69.7} & 86.2 & 76.8 \\
+ & Coord., 1 ep. & 78.4 & 67.0 & \textbf{92.4} & 76.6 \\
+ & Coord., 3 ep. & 78.9 & 66.5 & 92.2 & \textbf{77.0} \\
+\bottomrule
+\end{tabular}}%
+\ifdim\wd\prtable>\columnwidth\resizebox{\columnwidth}{!}{\usebox{\prtable}}\else\makebox[\columnwidth]{\usebox{\prtable}}\fi
+\caption{Pointing accuracy of the released models and our fine-tunes. PointArena and PixMo are pointing accuracy, and COCO absent is the share of photographs without the target where the model says nothing is there (Section~\ref{sec:setup}). F1 combines PointArena accuracy, as recall, with precision, the share of right answers among all answers that give a point on PointArena and COCO absent together. JSON and Coord.\ are our fine-tunes after one or three epochs, and Coord.\ uses our decoding scheme (Section~\ref{sec:method}). Bold marks the best value for each model.}
+\label{tab:pr}
+\end{table}

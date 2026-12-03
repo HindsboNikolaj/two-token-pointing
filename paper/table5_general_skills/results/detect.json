@@ -1,0 +1,128 @@
+{
+  "rows": [
+    {
+      "base": "Gemma 4 E2B",
+      "data": "pointing-only",
+      "arm": "JSON",
+      "run": "e2b-json",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 998,
+      "change_vs_base_points": -21.4,
+      "base_hits": 214
+    },
+    {
+      "base": "Gemma 4 E2B",
+      "data": "pointing-only",
+      "arm": "Coord.",
+      "run": "e2b-compact",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 1000,
+      "change_vs_base_points": -21.4,
+      "base_hits": 214
+    },
+    {
+      "base": "Gemma 4 E4B",
+      "data": "pointing-only",
+      "arm": "JSON",
+      "run": "e4b-json",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 999,
+      "change_vs_base_points": -35.9,
+      "base_hits": 359
+    },
+    {
+      "base": "Gemma 4 E4B",
+      "data": "pointing-only",
+      "arm": "Coord.",
+      "run": "e4b-compact",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 1000,
+      "change_vs_base_points": -35.9,
+      "base_hits": 359
+    },
+    {
+      "base": "Qwen3.5-2B",
+      "data": "pointing-only",
+      "arm": "JSON",
+      "run": "q2b-json",
+      "form": "base model's released box prompt",
+      "hits": 360,
+      "n": 1000,
+      "pct": 36.0,
+      "parse_failures": 371,
+      "change_vs_base_points": -49.5,
+      "base_hits": 855
+    },
+    {
+      "base": "Qwen3.5-2B",
+      "data": "pointing-only",
+      "arm": "Coord.",
+      "run": "q2b-compact",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 1000,
+      "change_vs_base_points": -85.5,
+      "base_hits": 855
+    },
+    {
+      "base": "Qwen3.5-9B",
+      "data": "pointing-only",
+      "arm": "JSON",
+      "run": "q9b-json",
+      "form": "base model's released box prompt",
+      "hits": 28,
+      "n": 1000,
+      "pct": 2.8,
+      "parse_failures": 959,
+      "change_vs_base_points": -86.3,
+      "base_hits": 891
+    },
+    {
+      "base": "Qwen3.5-9B",
+      "data": "pointing-only",
+      "arm": "Coord.",
+      "run": "q9b-compact",
+      "form": "base model's released box prompt",
+      "hits": 0,
+      "n": 1000,
+      "pct": 0.0,
+      "parse_failures": 1000,
+      "change_vs_base_points": -89.1,
+      "base_hits": 891
+    },
+    {
+      "base": "Gemma 4 E2B",
+      "data": "pointing-only + self-replay",
+      "arm": "Coord.",
+      "run": "e2b-compact-repair3",
+      "form": "base model's released box prompt",
+      "hits": 268,
+      "n": 1000,
+      "pct": 26.8
+    },
+    {
+      "base": "Qwen3.5-2B",
+      "data": "pointing-only + self-replay",
+      "arm": "Coord.",
+      "run": "q2b-compact-repair3",
+      "form": "base model's released box prompt",
+      "hits": 854,
+      "n": 1000,
+      "pct": 85.4
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "checkpoints": {
+    "e2b-compact-repair3": {
+      "label": "Gemma 4 E2B two-token + self-replay",
+      "for_paper": true,
+      "parent": "e2b-base",
+      "pointing_only_row": "e2b-compact",
+      "columns": {
+        "Reading text (TextVQA)": {
+          "value": 71.8,
+          "n": 1000,
+          "base_value": 70.5,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": 1.23,
+            "ci95": [
+              -0.05,
+              2.53
+            ]
+          },
+          "status": "final"
+        },
+        "Questions (RealWorldQA)": {
+          "value": 51.4,
+          "n": 762,
+          "base_value": 51.0,
+          "change_vs_base": {
+            "n": 762,
+            "diff": 0.3937,
+            "ci95": [
+              -1.71,
+              2.36
+            ]
+          },
+          "status": "final"
+        },
+        "Captions (Flickr30k CIDEr-D x100)": {
+          "value": 39.2,
+          "n": 1000,
+          "base_value": 41.3,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": -2.11,
+            "ci95": [
+              -3.37,
+              -0.84
+            ]
+          },
+          "status": "final"
+        },
+        "Math (GSM8K)": {
+          "value": 90.6,
+          "n": 1319,
+          "base_value": 91.2,
+          "change_vs_base": {
+            "n": 1319,
+            "diff": -0.6065,
+            "ci95": [
+              -1.59,
+              0.38
+            ]
+          },
+          "status": "final"
+        },
+        "Instructions (IFEval strict)": {
+          "value": 78.7,
+          "n": 541,
+          "base_value": 80.6,
+          "change_vs_base": {
+            "n": 541,
+            "diff": -1.8484,
+            "ci95": [
+              -4.25,
+              0.37
+            ]
+          },
+          "status": "final"
+        },
+        "Detect (RefCOCOg 1,000, base released box prompt, strict)": {
+          "value": 26.8,
+          "n": 1000,
+          "base_value": 21.4,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": 5.4,
+            "ci95": [
+              3.4,
+              7.5
+            ]
+          },
+          "status": "final",
+          "hits": 268,
+          "parse_failures": 486
+        },
+        "Point (PointArena 782, main decoding: Gaussian + stop rule tau 0.4, greedy first step; ours)": {
+          "value": 51.3,
+          "n": 782,
+          "base_value": 45.9,
+          "change_vs_base": {
+            "n": 782,
+            "diff": 5.3708,
+            "ci95": [
+              1.92,
+              8.95
+            ]
+          },
+          "status": "final"
+        },
+        "Tool calls (BFCL call and no-call mean)": {
+          "value": 87.7,
+          "call_score": 92.5,
+          "no_call_score": 82.9,
+          "n_call": 400,
+          "n_no_call": 240
+        }
+      }
+    },
+    "q2b-compact-repair3": {
+      "label": "Qwen3.5-2B two-token + self-replay",
+      "for_paper": true,
+      "parent": "q2b-base",
+      "pointing_only_row": "q2b-compact",
+      "columns": {
+        "Reading text (TextVQA)": {
+          "value": 79.1,
+          "n": 1000,
+          "base_value": 78.4,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": 0.72,
+            "ci95": [
+              -0.75,
+              2.22
+            ]
+          },
+          "status": "final"
+        },
+        "Questions (RealWorldQA)": {
+          "value": 66.3,
+          "n": 762,
+          "base_value": 67.7,
+          "change_vs_base": {
+            "n": 762,
+            "diff": -1.4436,
+            "ci95": [
+              -3.41,
+              0.52
+            ]
+          },
+          "status": "final"
+        },
+        "Captions (Flickr30k CIDEr-D x100)": {
+          "value": 38.1,
+          "n": 1000,
+          "base_value": 49.1,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": -10.99,
+            "ci95": [
+              -13.15,
+              -8.91
+            ]
+          },
+          "status": "final"
+        },
+        "Math (GSM8K)": {
+          "value": 77.6,
+          "n": 1319,
+          "base_value": 78.8,
+          "change_vs_base": {
+            "n": 1319,
+            "diff": -1.213,
+            "ci95": [
+              -3.41,
+              1.06
+            ]
+          },
+          "status": "final"
+        },
+        "Instructions (IFEval strict)": {
+          "value": 65.8,
+          "n": 541,
+          "base_value": 67.1,
+          "change_vs_base": {
+            "n": 541,
+            "diff": -1.2939,
+            "ci95": [
+              -4.99,
+              2.4
+            ]
+          },
+          "status": "final"
+        },
+        "Detect (RefCOCOg 1,000, base released box prompt, strict)": {
+          "value": 85.4,
+          "n": 1000,
+          "base_value": 85.5,
+          "change_vs_base": {
+            "n": 1000,
+            "diff": -0.1,
+            "ci95": [
+              -1.6,
+              1.4
+            ]
+          },
+          "status": "final",
+          "hits": 854,
+          "parse_failures": 2
+        },
+        "Point (PointArena 782, main decoding: Gaussian + stop rule tau 0.4, greedy first step; ours)": {
+          "value": 68.0,
+          "n": 782,
+          "base_value": 57.2,
+          "change_vs_base": {
+            "n": 782,
+            "diff": 10.8696,
+            "ci95": [
+              7.42,
+              14.32
+            ]
+          },
+          "status": "final"
+        },
+        "Tool calls (BFCL call and no-call mean)": {
+          "value": 72.1,
+          "call_score": 83.0,
+          "no_call_score": 61.2,
+          "n_call": 400,
+          "n_no_call": 240
+        }
+      }
+    }
+  }
+}

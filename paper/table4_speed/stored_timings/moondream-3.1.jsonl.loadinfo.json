@@ -1,0 +1,37 @@
+{
+  "kestrel_load_info": true,
+  "device": "NVIDIA H100 80GB HBM3",
+  "capability": [
+    9,
+    0
+  ],
+  "kv_cache_dtype": "torch.bfloat16",
+  "page_size": 1,
+  "kv_scales_loaded": false,
+  "megakernel_target": "None",
+  "megakernel_buckets": [],
+  "cuda_graphs": true,
+  "param_dtypes": {
+    "torch.bfloat16": 586,
+    "torch.uint8": 40
+  },
+  "buffer_dtypes": {
+    "torch.float32": 89,
+    "torch.bfloat16": 48
+  },
+  "param_gb_by_dtype": {
+    "torch.bfloat16": 2.415,
+    "torch.uint8": 8.053
+  },
+  "expert_tensors_sample": {
+    "text.blocks.4.mlp.mlp.up_experts.weight": "torch.uint8",
+    "text.blocks.4.mlp.mlp.down_experts.weight": "torch.uint8",
+    "text.blocks.5.mlp.mlp.up_experts.weight": "torch.uint8",
+    "text.blocks.5.mlp.mlp.down_experts.weight": "torch.uint8",
+    "text.blocks.6.mlp.mlp.up_experts.weight": "torch.uint8",
+    "text.blocks.6.mlp.mlp.down_experts.weight": "torch.uint8"
+  },
+  "n_expert_tensors": 80,
+  "megakernel_launch_count_after_run": 0,
+  "no_megakernel_switch": true
+}

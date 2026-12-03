@@ -1,0 +1,501 @@
+record_id	coco_image_id	absent_class
+3cc11df6b1	560349	toilet
+43b655cfcd	413008	spoon
+5203777e89	68435	umbrella
+f7d601f4ba	16896	bed
+59315e5b8c	370602	train
+3813f9897f	88552	sports ball
+9936958c88	269922	bicycle
+c032bf6bc8	524694	elephant
+24518d1230	315939	tie
+626375e3a7	494620	dog
+06dd5216c2	548164	vase
+8367d6194e	318837	bird
+f8d5866e43	214648	handbag
+c441aca278	398652	chair
+b503d33d9c	212761	handbag
+78ebfcbc14	548246	snowboard
+a958f68eaa	58785	dog
+32bbb3dc52	16744	kite
+636b1c1edb	240393	bear
+e5cdd303a1	279984	frisbee
+0e12089b21	166003	toothbrush
+5a9cf96b0c	221666	traffic light
+baca6b56ce	323853	hot dog
+9be0978509	158660	donut
+63c98d2ca1	41633	airplane
+d62d1a4c56	182021	frisbee
+a22f2dcce6	198752	pizza
+3329ce9fb8	277073	handbag
+ae36584a5b	64359	sheep
+92bb1b6e88	339738	dog
+95ed9c6eb4	13550	cat
+48b1e4b59f	158882	skis
+a90410972d	415648	skis
+d7653ea813	450324	fire hydrant
+0cb1e88ba8	13232	vase
+251b7b4cf5	2495	chair
+8da88184ef	146773	donut
+9b2189f30e	164983	zebra
+aca5e1feeb	405306	sheep
+e07a38a686	445594	bear
+f29238ec46	317035	handbag
+fcacfcf82e	300479	boat
+dba9f7e7ff	139072	kite
+beb7ecf980	383413	zebra
+35dba30949	369998	clock
+576881b041	556837	couch
+cf3890ae2e	5060	keyboard
+e3cd7e473c	293548	tv
+6ffa213e16	65798	skateboard
+1166260518	570643	broccoli
+b3fa1476e1	170340	skateboard
+df2f27544e	99515	scissors
+d9fc7f23a1	357532	kite
+9389642cf7	139872	skateboard
+16f41b974e	47471	snowboard
+198d4f5710	182903	elephant
+7a6e4ee403	170716	donut
+714ad61acd	371910	keyboard
+cefebd3c6a	72935	toothbrush
+d193490f10	5820	stop sign
+dec3586a0d	135785	truck
+ddfb1932e3	573571	kite
+af189faf02	260486	laptop
+9293f5bdd8	469343	horse
+c9b408244f	448765	couch
+b5ff154c21	272968	toilet
+2bba5b7352	523230	cup
+33b13bcdfd	171962	train
+c181dea268	378126	surfboard
+f888464d6e	419989	apple
+2b6718d103	504516	bear
+bd4cb89e43	487931	kite
+25237189ce	19047	airplane
+1838e0432f	537727	scissors
+140576a99e	277793	tie
+67e974ef5d	555920	banana
+53e7707149	437895	book
+3f5626c840	465806	spoon
+b1d5d50445	250804	cat
+e332fb7c8d	220382	sports ball
+dff2b52d7b	43404	motorcycle
+aff1ff3679	37339	fire hydrant
+72122e83a1	372913	frisbee
+54f0599b14	47801	apple
+8f38d35dd9	42399	vase
+15454412ae	453093	potted plant
+29a34d3b72	210439	baseball bat
+fb72fe1fcd	330511	bear
+9d1aa78a20	514464	dining table
+5ca04ed64b	268831	potted plant
+f971b34137	66841	microwave
+ccbc565d28	500859	bear
+f5046f61c0	533550	surfboard
+a157fc4fbd	84454	toothbrush
+a125be2635	19313	kite
+de6d367a9f	558101	dog
+110590fd7d	318570	surfboard
+3c07c1bb91	376754	sports ball
+5e4d791ec4	34137	microwave
+cefaceaf8c	451835	baseball glove
+3aef38e91a	541017	frisbee
+449a5921e7	440093	tennis racket
+a23668d8d5	85911	surfboard
+b761b864fb	183273	airplane
+ee72b450af	248163	boat
+df3ccf8468	237783	kite
+3eacebff19	377427	banana
+24e9c48a81	388126	chair
+40cb1f69f5	310302	potted plant
+90ad2fc32a	322844	vase
+7cfb1c30cb	358103	bed
+5a6a736418	388581	bed
+167c54bba1	110562	bed
+58c2579a12	188318	frisbee
+4eb3ab005e	5586	sports ball
+ab71d9c22a	436317	kite
+b7ceec8e3e	481010	skateboard
+5f25188691	430052	potted plant
+c564c952f0	360209	hot dog
+97f94e70d9	254169	bottle
+e813d46e19	360371	refrigerator
+4d520999e0	235788	couch
+5a1ef9c9f0	234691	scissors
+a2eb440c88	49761	cow
+f1e846b5f8	485673	skateboard
+4b5023d011	411872	toilet
+fbc4a931c8	203239	tennis racket
+dbf7039cd0	324285	giraffe
+e77fb9b29d	448114	motorcycle
+299c4555dd	459575	bird
+c7f284ad6d	62025	toaster
+3172cf1034	537376	backpack
+503709a0d9	404702	hair drier
+da0f0d10c9	423513	bird
+e0a8968b95	407825	couch
+a2f7ff83f8	444928	cow
+401219f5f1	554377	bus
+79dd48124b	390072	hair drier
+7a3669fa0e	335041	bicycle
+78b1096581	146150	bed
+b943a3d387	364126	kite
+d873074b1f	496801	bottle
+b0580d88e9	394322	teddy bear
+98a26cc2c6	385103	toaster
+6130fe04ab	536403	pizza
+d11a416f9f	227221	baseball bat
+f20f434159	125208	tv
+8ef14afcdd	344125	airplane
+9281e51ce9	407861	couch
+1dcdeaa333	396178	laptop
+ad48b5ff0b	284220	skis
+37e3887d06	43098	backpack
+19f7af17c8	458510	toilet
+1d075e0169	289173	car
+f7ad2dac09	113559	boat
+2cda596d10	289073	motorcycle
+f5d33fb9a4	241	tv
+dcbede4bb5	1340	toothbrush
+0e75a57d67	365277	potted plant
+a749d9b1d9	543600	frisbee
+69f45713b3	44309	airplane
+7ecd834df5	33131	remote
+a4df06d2d4	565693	parking meter
+5a9f7f540b	239773	frisbee
+644e792e6c	444565	spoon
+d069da1167	546091	orange
+acf8ae0a16	298578	skis
+6a6aa0cb11	566105	sandwich
+56451cd133	129065	suitcase
+e63bb6cb38	46919	baseball glove
+d291f2b9dd	438505	broccoli
+942c3d1ddc	85803	couch
+29852f33b3	526751	truck
+4258c136b3	316054	car
+3af1c4f6e1	411303	clock
+4f33a86596	490842	banana
+b12eee7879	44068	toothbrush
+623fdddd6c	360877	fork
+0af7d652db	73467	bird
+467f291070	386553	broccoli
+4553d2a327	538319	surfboard
+06e62c0238	187240	car
+2d059c6908	284749	tennis racket
+3777a5e449	444888	airplane
+457ee27f1d	457848	boat
+e2004f3f94	18896	zebra
+c84e316df5	6028	skis
+89d71a4197	519275	snowboard
+3ae89f69af	464153	bus
+8cfe967073	462663	potted plant
+ca92b870c4	554900	potted plant
+e81007efaf	398045	umbrella
+c48eb4b174	513016	baseball glove
+97bc230afe	451949	skis
+27879bcd6a	430047	bed
+6bf856ba03	439427	skateboard
+35c19e39b7	455666	umbrella
+1c13b15b32	36522	tie
+0d984a93a8	47435	pizza
+4dcb566693	139455	sheep
+8f1f2035b3	468483	kite
+832f3ddc8d	171809	fire hydrant
+ee0fe28184	413058	toothbrush
+32623ee5e3	565296	carrot
+0662de0e87	358293	toilet
+d4a953bef7	332432	umbrella
+f1a95fe0fa	552510	tennis racket
+d6f6665033	96492	bed
+0264f5988c	509028	laptop
+45f026c09e	235352	cup
+099ca19174	15687	snowboard
+4b16043948	440709	pizza
+4f2c7c7d37	271900	zebra
+6062ef3d15	241599	refrigerator
+daae7fca24	480311	umbrella
+63ad0a2ed7	452027	dog
+14019c1c9f	314557	backpack
+b13baa6564	195042	oven
+2c263916e7	426700	skis
+5f0e26f983	383270	orange
+03e6bbe19f	435257	teddy bear
+d0b7e4d7f7	347389	keyboard
+e2d96080e5	499400	kite
+7373191eb8	478550	baseball glove
+056e0fbf2d	79261	scissors
+ca79646b79	491689	umbrella
+764831c2b3	451014	traffic light
+f1e6a2d96c	431967	toaster
+a2f16961dc	465986	tennis racket
+9ff6fdb316	377355	giraffe
+693eacc27f	498942	horse
+7b533e6e06	195897	refrigerator
+a644cc4521	257920	truck
+e0adaf5512	438495	dining table
+eed83f1db8	160496	baseball bat
+0663e327f0	255470	pizza
+a2811406c2	210241	airplane
+f8f38f4e73	515077	bed
+ae7934af97	89643	skis
+007628a811	441165	train
+a7475c7e56	345294	baseball bat
+2228d67ade	429759	suitcase
+f18060a687	427901	toilet
+3c0129b375	529065	baseball glove
+6904b97d17	5706	horse
+316156f4d9	546826	hair drier
+643d9b2559	192437	baseball glove
+35b5267f73	28719	fork
+6ea3971d68	505565	sheep
+dae7c9bfff	226662	boat
+3eef0b629a	472595	sink
+5b000d89ef	426101	bear
+f38b783597	569926	chair
+2840f68420	35974	parking meter
+c73c4fdaf0	90554	hair drier
+ba1b7806d7	461655	book
+44dbefa730	569917	spoon
+343773f29e	20070	vase
+1dc698c037	90429	teddy bear
+2d6f5c40f6	128669	airplane
+71c86a57ab	314192	bicycle
+f279ed962f	489842	book
+2e5c088e66	410735	knife
+a5144d419d	539566	orange
+70214e5c62	208406	skis
+58ee80e106	136734	baseball bat
+e899490124	503823	bus
+0dc55caf43	369685	potted plant
+26087d8455	180515	bench
+2381767373	237942	handbag
+7172a2d0f0	21365	chair
+1857c2a56b	297444	banana
+876e5f42c7	109679	laptop
+5cd7090dac	298186	bear
+f747851341	563723	donut
+b1c51b14b9	367313	laptop
+6f48f6fe1b	489896	bus
+39540a4ca5	279256	dog
+0d79d2862f	518363	bear
+ef9f9b9660	149155	baseball glove
+0b8737ab3c	32054	handbag
+c9ca5eb0cf	180363	sheep
+d11f1c62a8	263679	surfboard
+5a64a896c5	143247	hair drier
+f7d25e7719	289889	parking meter
+938b1c5c71	526103	backpack
+bb37f3eee4	459034	tv
+316baa8f94	178435	giraffe
+85e99ae748	244581	horse
+91dd479c4d	175244	suitcase
+077da142df	293390	knife
+4b4ea41364	415360	kite
+14a255cc21	69535	sandwich
+850ac9701f	247790	bottle
+f6e5caeefc	7818	book
+c81aa58aeb	500723	horse
+376d389534	113571	couch
+0892ced7fd	332087	frisbee
+aca2a67ae8	278359	toilet
+c1180663b0	508949	tennis racket
+3151e4039e	424879	mouse
+84d999f85e	506085	teddy bear
+c0f9a52f8b	226496	bus
+e717bf12f5	202507	pizza
+ef8713ce4e	483836	bird
+182180b241	122672	tennis racket
+4c52c8a12a	115266	stop sign
+d150e820b3	520150	clock
+09a46f45c4	569674	bear
+0d3a41b0a0	80145	tennis racket
+263615fda4	570101	toilet
+289b531a68	437010	suitcase
+222f68f9ec	458992	bottle
+58b6a19f62	314689	bottle
+6895554a90	427113	stop sign
+5ef2017b62	451511	skateboard
+ff9f597f8f	527704	bus
+7222fa7580	562030	dining table
+d782758e0d	400803	motorcycle
+c3ada9b929	331349	toaster
+7b270016c5	170442	toilet
+c0fbdbef0c	34820	train
+b650f8e5b3	343803	surfboard
+fc782076bc	81761	baseball bat
+cb14ebffb8	351559	stop sign
+04be1dabd9	232807	motorcycle
+7bc09182d7	479723	backpack
+352efbc2f3	497838	frisbee
+b8eca89010	148955	suitcase
+845a0f9e40	536027	tie
+da3fd236de	314986	suitcase
+fbf3db00cc	19544	couch
+51aa8041e4	310545	apple
+80eac8dfe5	388066	laptop
+7b3030ffcd	97865	baseball glove
+79813e1392	266677	horse
+ffb0d4dd8e	58778	sports ball
+6a45cd19e7	94538	cat
+88632a9e97	352496	skateboard
+4ca09a9fdd	111867	elephant
+0c055c8a7b	62808	carrot
+3586e632ec	53569	microwave
+d562959b5f	509719	zebra
+d9e8ecaa6a	375909	sink
+176786ca34	241431	bottle
+c85d8db251	468603	surfboard
+13dead203e	500118	teddy bear
+ddcca15041	167588	train
+58bbdf996f	82731	umbrella
+e2af6d7504	210204	hot dog
+b933be9fd3	169514	skateboard
+89746f230e	354061	giraffe
+e775dd0f1f	117374	giraffe
+9ee478ade2	177810	clock
+dcfde36d20	226848	snowboard
+9ebe25d43a	546229	sports ball
+6ce9e7ab6e	419653	toaster
+5f97fe2eca	14135	skis
+2fade4633f	458903	mouse
+96621becb1	327890	bicycle
+4335904d75	289423	tennis racket
+3112f34c39	329373	banana
+76669bbeb6	99269	spoon
+42c4c6d360	181542	train
+ecdaf85223	445695	banana
+5c773aad53	540174	broccoli
+24bbca59cd	435481	boat
+0615568538	73560	cake
+c9c452dced	153300	bed
+2a5b81e9a6	63114	handbag
+55fc7258f8	506115	snowboard
+f5d72f96fb	517619	skis
+7d8160cdd0	339761	clock
+1d49b19310	122787	toilet
+fd7cb08cbd	558794	motorcycle
+c16d2d44f9	443065	handbag
+4865397f50	251343	fork
+8f757810fb	108531	bicycle
+8af63d5eb4	46924	fork
+91bdb779cc	402903	train
+f99fdc47c2	55139	bus
+874a678ce2	125853	giraffe
+ddf97c2727	310735	frisbee
+59b76bccf8	558510	stop sign
+600bd3e4ca	296460	toilet
+fdcab71a0e	153624	baseball bat
+2922ffcfb7	209773	tie
+eb0607eed3	571943	stop sign
+e0b72e499f	33979	skateboard
+68c7cb0169	102174	sheep
+1b46f2c16e	158354	suitcase
+a5e9f483e5	313428	dining table
+a6f281a4c7	276693	cat
+1c6c27d320	117424	skateboard
+bc9aee6661	534336	bird
+4029a9d9fd	560902	skateboard
+24192f150d	1722	boat
+7b8e31b666	253940	car
+50bfcc7cb4	306989	donut
+11b6880cf4	400347	bottle
+6c3a522e99	219754	bus
+1251d61179	229383	mouse
+4114763b73	204767	spoon
+dbce406665	214463	clock
+c2a662a66c	227952	pizza
+a353704112	467873	sheep
+260b75108e	579362	train
+039794569b	295956	baseball glove
+51fc45809d	206620	microwave
+c163393d3c	577321	sandwich
+cd8c5dc8b4	568111	chair
+1645428537	321516	boat
+8d0c5d3f47	229631	bed
+efdbe8a0b4	263586	baseball glove
+eed7fed976	496268	bench
+2f87bbe5c3	32124	tie
+00811b5ede	475407	bicycle
+08e3dec773	566908	baseball bat
+dfd812aeed	437540	car
+e90cec63e5	274298	bear
+1e7ef6b63a	408873	cow
+3b8130600c	547645	giraffe
+a2fdae78b6	373284	suitcase
+9b9496b279	2592	spoon
+9ab6d20735	46031	remote
+4d3e71b64d	252008	bear
+498d1aea03	124279	keyboard
+f4cb6077e3	550862	apple
+f5ee04c0e7	529806	surfboard
+ef4c979e05	493279	tie
+cfbe08aacd	30290	dining table
+569316c926	276549	dog
+4ef39231b1	185768	toothbrush
+02f15edb0f	229317	truck
+325d991754	208	microwave
+42a9c5f234	496548	baseball glove
+ecb31a7320	103358	hair drier
+975b0d0a6f	265108	backpack
+9b80b543b8	130812	motorcycle
+ab61124103	359219	banana
+fa11c705cf	208740	cup
+348b7abc9c	145227	backpack
+38d62c2a5d	254638	snowboard
+0a7a9e6649	470931	orange
+e3d9cc24ea	161810	fork
+84be96ace6	456968	laptop
+65f62b33df	407083	bus
+680c3aad13	347630	zebra
+5913815c1f	228411	motorcycle
+dc12959fff	24566	airplane
+d188737e93	460812	refrigerator
+e746da4eee	173229	sports ball
+66ee9c5e2f	290179	hair drier
+0a47ef7b97	137479	parking meter
+ddc6290f10	543581	knife
+7062773fa8	400851	bed
+2c8a295d64	403950	cat
+23e848b33e	186276	teddy bear
+9724c6e070	496093	stop sign
+8e2486561a	95371	airplane
+60a57baf32	68933	cat
+2f71cac32a	498915	umbrella
+96513a14ac	456143	bottle
+a470e21538	454601	bear
+2bc12e39d9	487385	broccoli
+38c18bdbd8	88183	toothbrush
+00d2a0ee6a	221932	truck
+b48d32f8a0	150623	motorcycle
+d01d1adf8c	503412	vase
+efbcd52261	264420	cow
+ab5d73203e	403907	fire hydrant
+9ef99b110f	442143	elephant
+a4729361af	57387	bed
+96b2840da4	16716	elephant
+a991dc5191	19712	laptop
+a4560959c8	201526	umbrella
+5045b5c981	66460	backpack
+1b0ff9c4ae	254460	motorcycle
+d636307311	161557	horse
+77cd4e3e26	233236	tv
+36f8ffed1c	496954	pizza
+4fc8c322c9	260232	parking meter
+84e163b7fd	21452	boat
+1228e57dad	18874	zebra
+67a215995f	298547	spoon
+3f68d4233a	203096	umbrella
+224a2487e3	342442	couch
+eba02b037f	155912	boat
+b3199b16a5	426777	sandwich
+bfc3d3435c	45728	cup
+2e93d6811c	195685	bicycle
+01f175a8f4	280498	fork
+a38617c4ff	122039	motorcycle
+2a4a676505	201043	backpack
+83527d24a4	443818	bird
+60e06f3c08	528257	sheep
+acf2db3918	112664	fire hydrant
+1b5e4f43f7	531189	horse
+61e76249e9	356094	frisbee
+b5fe6d4508	490338	airplane

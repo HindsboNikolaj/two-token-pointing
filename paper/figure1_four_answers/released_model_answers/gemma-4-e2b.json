@@ -1,0 +1,25 @@
+{
+  "model_key": "gemma-4-e2b",
+  "served_name": "gemma-4-e2b",
+  "id": "a70abb5e7c",
+  "frame": "pointarena:a70abb5e7c",
+  "frame_sent_px": [
+    2121,
+    1193
+  ],
+  "sent_prompt": "point: coins",
+  "request": {
+    "model": "gemma-4-e2b",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "raw_text": "```json\n[\n  {\"point\": [478, 512], \"label\": \"coins\"}\n]\n```",
+  "finish_reason": "stop",
+  "completion_tokens": 30,
+  "prompt_tokens": 1114,
+  "seconds": 2.36
+}

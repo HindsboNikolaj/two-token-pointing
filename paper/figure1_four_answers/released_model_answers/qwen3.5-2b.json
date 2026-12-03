@@ -1,0 +1,25 @@
+{
+  "model_key": "qwen3.5-2b",
+  "served_name": "qwen3.5-2b",
+  "id": "a70abb5e7c",
+  "frame": "pointarena:a70abb5e7c",
+  "frame_sent_px": [
+    2121,
+    1193
+  ],
+  "sent_prompt": "point: coins",
+  "request": {
+    "model": "qwen3.5-2b",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "raw_text": "Here are the **coins** visible in the image, identified by their denomination and visual features:\n\n---\n\n### 🪙 **1 Euro Coins (Bi-metallic)**\nThese are the most prominent coins — they have a **gold-colored outer ring** and a **silver-colored inner disc**, with the number “1” and “EURO” embossed on the silver side.\n\n- **Location**: Scattered across the 10 Euro and 20 Euro notes.\n- **Count**: 6 coins total.\n  - 3 on the 10 Euro note (two stacked, one beside them).\n  - 3 on the 20 Euro note (one stacked, two beside).\n\n> *Note: These are standard 1 Euro coins introduced in 2002.*\n\n---\n\n### 🪙 **50 Euro Coin (Gold-colored only)**\n- **Location**: Partially visible on the far right edge, overlapping the 10 Euro note.\n- **Denomination**: 50 Euro coin (gold-colored, no silver center).\n- **Count**: 1 coin.\n\n---\n\n### 🪙 **20 Euro Coin (Gold-colored only)**\n- **Location**: Partially visible behind the 50 Euro coin on the right.\n- **Denomination**: 20 Euro coin (gold-colored, no silver center).\n- **Count**: 1 coin.\n\n---\n\n### 📌 Summary:\n- **Total coins shown**: 6\n  - 6 × 1 Euro coins\n  - 1 × 50 Euro coin\n  - 1 × 20 Euro coin\n\n*(Note: The 20 Euro note is also present — but that’s a banknote, not a coin.)*\n\n---\n\n✅ So, the **coins** are:\n- Six **1 Euro coins**\n- One **50 Euro coin**\n- One **20 Euro coin**\n\nAll bi-metallic except the 50 and 20 Euro coins, which are gold-colored.\n\n--- \n\nLet me know if you’d like coordinates or bounding boxes for each!",
+  "finish_reason": "stop",
+  "completion_tokens": 452,
+  "prompt_tokens": 2459,
+  "seconds": 2.29
+}

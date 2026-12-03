@@ -1,0 +1,124 @@
+{
+  "rows": [
+    {
+      "model": "Gemma 4 E2B",
+      "arm": "JSON",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 7.88933953719073,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 48316416,
+      "total_params_log": 5152613920,
+      "flops_lora_total": 716918802400063236
+    },
+    {
+      "model": "Gemma 4 E2B",
+      "arm": "coord",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 7.8343361009362145,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 49853952,
+      "total_params_log": 5154151456,
+      "flops_lora_total": 687629844636492824
+    },
+    {
+      "model": "Gemma 4 E2B",
+      "arm": "coord + self-replay",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 5.1199820620430465,
+      "steps": 2076,
+      "examples": 33216,
+      "trainable_log": 49853952,
+      "total_params_log": 5154151456,
+      "flops_lora_total": 433341354338213940
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "arm": "JSON",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 9.482032483954164,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 69763072,
+      "total_params_log": 8010863904,
+      "flops_lora_total": 1280765668026991800
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "arm": "coord",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 9.470459135868069,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 72325632,
+      "total_params_log": 8013426464,
+      "flops_lora_total": 1221451590490447568
+    },
+    {
+      "model": "Qwen3.5-2B",
+      "arm": "JSON",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 9.918032948980835,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 33638400,
+      "total_params_log": 2246880064,
+      "flops_lora_total": 350248285819943680
+    },
+    {
+      "model": "Qwen3.5-2B",
+      "arm": "coord",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 9.698392063975076,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 35688448,
+      "total_params_log": 2250502976,
+      "flops_lora_total": 326358149403207168
+    },
+    {
+      "model": "Qwen3.5-2B",
+      "arm": "coord + self-replay",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 6.746925932158613,
+      "steps": 2026,
+      "examples": 32416,
+      "trainable_log": 35688448,
+      "total_params_log": 2250502976,
+      "flops_lora_total": 216006707821951232
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "arm": "JSON",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 12.977308834953066,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 86556672,
+      "total_params_log": 9496370416,
+      "flops_lora_total": 1237877625181407744
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "arm": "coord",
+      "epochs": 1,
+      "gpus": 1,
+      "h100_h": 12.641453173349825,
+      "steps": 3124,
+      "examples": 49984,
+      "trainable_log": 94756864,
+      "total_params_log": 9510862064,
+      "flops_lora_total": 1137642602592518656
+    }
+  ]
+}

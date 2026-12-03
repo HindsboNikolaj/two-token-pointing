@@ -1,0 +1,253 @@
+{
+  "provenance": "Re-scored original stored answers with evaluate/general_skills/bfcl_reread.py; raw BFCL answers are not bundled. stored_right is the original verdict count. source_sha256 identifies the input JSONL bytes.",
+  "package": "bfcl-eval==2026.3.23",
+  "rows": {
+    "qwen25vl3b": {
+      "source_sha256": "ce668147baf2bdad75a6072ad9935682b4140b0fe2735fca77d13a2d1579d79b",
+      "simple_python": {
+        "right": 356,
+        "n": 400,
+        "stored_right": 356
+      },
+      "irrelevance": {
+        "right": 164,
+        "n": 240,
+        "stored_right": 164
+      }
+    },
+    "rexomni": {
+      "source_sha256": "2754f1f2dafd7423e0464e336cb18225a1cbd56af8f9f54b4401c9ac596bc4f7",
+      "simple_python": {
+        "right": 0,
+        "n": 400,
+        "stored_right": 0
+      },
+      "irrelevance": {
+        "right": 240,
+        "n": 240,
+        "stored_right": 240
+      }
+    },
+    "qwen25-3b": {
+      "source_sha256": "e71321f1e59f8bbacf5bee787ef3aac13dc5e0b5b884677a95d3be914a30fe96",
+      "simple_python": {
+        "right": 367,
+        "n": 400,
+        "stored_right": 367
+      },
+      "irrelevance": {
+        "right": 170,
+        "n": 240,
+        "stored_right": 170
+      }
+    },
+    "locate": {
+      "source_sha256": "ec22522163b31df34507747d2e6604b2e771a4f2effd2f9f2a510a17714bc0f0",
+      "simple_python": {
+        "right": 0,
+        "n": 400,
+        "stored_right": 0
+      },
+      "irrelevance": {
+        "right": 240,
+        "n": 240,
+        "stored_right": 240
+      }
+    },
+    "moondream": {
+      "source_sha256": "77fcd59bf8deecbdbd1dcec542248fb9550bcb6990d9f9bf0e922cb2c6d9c228",
+      "simple_python": {
+        "right": 210,
+        "n": 400,
+        "stored_right": 0
+      },
+      "irrelevance": {
+        "right": 103,
+        "n": 240,
+        "stored_right": 240
+      }
+    },
+    "e2b-base": {
+      "source_sha256": "2c9843134bf172f27ca4e46fa058824c019e7040887a4abb91c71fe53cb5a8f8",
+      "simple_python": {
+        "right": 370,
+        "n": 400,
+        "stored_right": 370
+      },
+      "irrelevance": {
+        "right": 200,
+        "n": 240,
+        "stored_right": 200
+      }
+    },
+    "e2b-json": {
+      "source_sha256": "f84d7baea96d42f9936af2e4ead4f3bfa821b81ace8381e28cc4a4cfdb4f0978",
+      "simple_python": {
+        "right": 378,
+        "n": 400,
+        "stored_right": 378
+      },
+      "irrelevance": {
+        "right": 149,
+        "n": 240,
+        "stored_right": 149
+      }
+    },
+    "e2b-compact": {
+      "source_sha256": "b41d9450c1166a2b4e856b9ab72e973eb5e50334a53fb77e3bef863ca869bb53",
+      "simple_python": {
+        "right": 25,
+        "n": 400,
+        "stored_right": 25
+      },
+      "irrelevance": {
+        "right": 238,
+        "n": 240,
+        "stored_right": 238
+      }
+    },
+    "e2b-replay": {
+      "source_sha256": "afa59516be689101675b093efa7ccd42212c24032a9da7a407dea7a40f1aa7ac",
+      "simple_python": {
+        "right": 370,
+        "n": 400,
+        "stored_right": 370
+      },
+      "irrelevance": {
+        "right": 199,
+        "n": 240,
+        "stored_right": 199
+      }
+    },
+    "q2b-base": {
+      "source_sha256": "1735d07ea2f185ca9a273dc871e3d51ce0f1e0e217578b1d37bb600da2957b68",
+      "simple_python": {
+        "right": 280,
+        "n": 400,
+        "stored_right": 280
+      },
+      "irrelevance": {
+        "right": 187,
+        "n": 240,
+        "stored_right": 187
+      }
+    },
+    "q2b-json": {
+      "source_sha256": "6769016905eedcf9b59a968a1074f66efb115bef8bdbbe0dd0b27a40da29eb61",
+      "simple_python": {
+        "right": 148,
+        "n": 400,
+        "stored_right": 105
+      },
+      "irrelevance": {
+        "right": 48,
+        "n": 240,
+        "stored_right": 231
+      }
+    },
+    "q2b-compact": {
+      "source_sha256": "17217b55fbddb4acf19589cbb8b3d817bc9d3572b67daa6a076b2ec0c89363c1",
+      "simple_python": {
+        "right": 0,
+        "n": 400,
+        "stored_right": 0
+      },
+      "irrelevance": {
+        "right": 240,
+        "n": 240,
+        "stored_right": 240
+      }
+    },
+    "q2b-replay": {
+      "source_sha256": "bab17d8da409f9f640d7db9025699a38edee34cc7a6f2f1557eca419482e668a",
+      "simple_python": {
+        "right": 332,
+        "n": 400,
+        "stored_right": 332
+      },
+      "irrelevance": {
+        "right": 147,
+        "n": 240,
+        "stored_right": 147
+      }
+    },
+    "e4b-base": {
+      "source_sha256": "63b15cc980981ec49cb215403eb654793a9d584f52c29a4e366ff64e21ef1f99",
+      "simple_python": {
+        "right": 367,
+        "n": 400,
+        "stored_right": 367
+      },
+      "irrelevance": {
+        "right": 216,
+        "n": 240,
+        "stored_right": 216
+      }
+    },
+    "e4b-json": {
+      "source_sha256": "959f54eee72cffd7e0694be390dae331d7f2916f61240af3195a66907bc80a48",
+      "simple_python": {
+        "right": 374,
+        "n": 400,
+        "stored_right": 374
+      },
+      "irrelevance": {
+        "right": 190,
+        "n": 240,
+        "stored_right": 190
+      }
+    },
+    "e4b-compact": {
+      "source_sha256": "1d08cdb700d16ecd914cfbb98a96016f929fd390e74a82c3d093a408b61b1b89",
+      "simple_python": {
+        "right": 233,
+        "n": 400,
+        "stored_right": 233
+      },
+      "irrelevance": {
+        "right": 225,
+        "n": 240,
+        "stored_right": 225
+      }
+    },
+    "q9b-base": {
+      "source_sha256": "e1a8eee2a581f812a72d289a649fbebb0e25e5634887978d0b8155fbf3d6d52e",
+      "simple_python": {
+        "right": 374,
+        "n": 400,
+        "stored_right": 374
+      },
+      "irrelevance": {
+        "right": 204,
+        "n": 240,
+        "stored_right": 204
+      }
+    },
+    "q9b-json": {
+      "source_sha256": "6b41030664d97e19fc4b18b8e28c248fb4df2da85a3fceb800e95e867909ec3c",
+      "simple_python": {
+        "right": 366,
+        "n": 400,
+        "stored_right": 355
+      },
+      "irrelevance": {
+        "right": 174,
+        "n": 240,
+        "stored_right": 199
+      }
+    },
+    "q9b-compact": {
+      "source_sha256": "e585145237a44660c9cce0649cf77dd7c421c4850ebb9b858a3745f9d3f7b269",
+      "simple_python": {
+        "right": 2,
+        "n": 400,
+        "stored_right": 2
+      },
+      "irrelevance": {
+        "right": 240,
+        "n": 240,
+        "stored_right": 240
+      }
+    }
+  }
+}

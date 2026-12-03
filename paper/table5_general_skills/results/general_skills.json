@@ -1,0 +1,1417 @@
+{
+  "description": "Stored general-skill scores, sample sizes, parse counts and paired intervals for models in Table 5 and its supplementary comparisons.",
+  "rows": {
+    "qwen25vl3b": {
+      "label": "Qwen2.5-VL-3B-Instruct",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 76.76,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "query": {
+          "score": 59.58,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 66.78,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 82.56,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 47.32,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 89.0,
+          "n": 400,
+          "parse_failures": 1,
+          "parse_failure_rate": 0.25
+        },
+        "bfcl_irrel": {
+          "score": 68.33,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "rexomni": {
+      "label": "Rex-Omni",
+      "parent": "qwen25vl3b",
+      "cells": {
+        "ocr": {
+          "score": 24.31,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -52.45,
+            "ci95": [
+              -55.62,
+              -49.21
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 43.83,
+          "n": 762,
+          "parse_failures": 1,
+          "parse_failure_rate": 0.13,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -15.75,
+            "ci95": [
+              -19.55,
+              -11.94
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 65.63,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -1.15,
+            "ci95": [
+              -4.16,
+              1.86
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 47.92,
+          "n": 1319,
+          "parse_failures": 4,
+          "parse_failure_rate": 0.3,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -34.65,
+            "ci95": [
+              -37.6,
+              -31.69
+            ],
+            "kept": false
+          }
+        },
+        "ifeval": {
+          "score": 27.73,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -19.59,
+            "ci95": [
+              -24.03,
+              -15.34
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 0.0,
+          "n": 400,
+          "parse_failures": 400,
+          "parse_failure_rate": 100.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -89.0,
+            "ci95": [
+              -92.0,
+              -85.75
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 100.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 31.67,
+            "ci95": [
+              25.83,
+              37.5
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "qwen25-3b": {
+      "label": "Qwen2.5-3B-Instruct (text)",
+      "parent": null,
+      "cells": {
+        "gsm8k": {
+          "score": 84.53,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 60.63,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 91.75,
+          "n": 400,
+          "parse_failures": 2,
+          "parse_failure_rate": 0.5
+        },
+        "bfcl_irrel": {
+          "score": 70.83,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "locate": {
+      "label": "LocateAnything-3B",
+      "parent": "qwen25-3b",
+      "cells": {
+        "ocr": {
+          "score": 0.0,
+          "n": 1000,
+          "parse_failures": 1,
+          "parse_failure_rate": 0.1
+        },
+        "query": {
+          "score": 6.56,
+          "n": 762,
+          "parse_failures": 2,
+          "parse_failure_rate": 0.26
+        },
+        "caption": {
+          "score": 0.35,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 0.83,
+          "n": 1319,
+          "parse_failures": 365,
+          "parse_failure_rate": 27.67,
+          "note": "blank image",
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -83.7,
+            "ci95": [
+              -85.67,
+              -81.65
+            ],
+            "kept": false
+          }
+        },
+        "ifeval": {
+          "score": 19.22,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "note": "blank image",
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -41.4,
+            "ci95": [
+              -46.21,
+              -36.6
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 0.0,
+          "n": 400,
+          "parse_failures": 400,
+          "parse_failure_rate": 100.0,
+          "note": "blank image",
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -91.75,
+            "ci95": [
+              -94.25,
+              -89.0
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 100.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "note": "blank image",
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 29.17,
+            "ci95": [
+              23.75,
+              35.0
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "moondream": {
+      "label": "Moondream 3.1",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 75.64,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "query": {
+          "score": 57.61,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 45.94,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 6.52,
+          "n": 1319,
+          "parse_failures": 5,
+          "parse_failure_rate": 0.38,
+          "note": "blank image"
+        },
+        "ifeval": {
+          "score": 70.06,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "note": "blank image"
+        },
+        "bfcl_simple": {
+          "score": 0.0,
+          "n": 400,
+          "parse_failures": 400,
+          "parse_failure_rate": 100.0,
+          "note": "blank image"
+        },
+        "bfcl_irrel": {
+          "score": 100.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "note": "blank image"
+        }
+      }
+    },
+    "e2b-base": {
+      "label": "Gemma 4 E2B",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 70.54,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "query": {
+          "score": 51.05,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 41.28,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 91.21,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 80.59,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 92.5,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_irrel": {
+          "score": 83.33,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "e2b-json": {
+      "label": "Gemma 4 E2B JSON (pointing-only)",
+      "parent": "e2b-base",
+      "cells": {
+        "ocr": {
+          "score": 69.55,
+          "n": 1000,
+          "parse_failures": 1,
+          "parse_failure_rate": 0.1,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -0.99,
+            "ci95": [
+              -3.36,
+              1.35
+            ],
+            "kept": false
+          },
+          "display_score": 69.6
+        },
+        "query": {
+          "score": 41.73,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -9.32,
+            "ci95": [
+              -12.34,
+              -6.3
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 37.83,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -3.45,
+            "ci95": [
+              -5.78,
+              -1.15
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 90.67,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -0.53,
+            "ci95": [
+              -1.74,
+              0.61
+            ],
+            "kept": true
+          }
+        },
+        "ifeval": {
+          "score": 78.37,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -2.22,
+            "ci95": [
+              -4.99,
+              0.37
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 94.5,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": 2.0,
+            "ci95": [
+              0.5,
+              3.75
+            ],
+            "kept": true
+          }
+        },
+        "bfcl_irrel": {
+          "score": 62.08,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": -21.25,
+            "ci95": [
+              -26.25,
+              -16.25
+            ],
+            "kept": false
+          }
+        }
+      }
+    },
+    "e2b-compact": {
+      "label": "Gemma 4 E2B two-token (pointing-only)",
+      "parent": "e2b-base",
+      "cells": {
+        "ocr": {
+          "score": 22.58,
+          "n": 1000,
+          "parse_failures": 127,
+          "parse_failure_rate": 12.7,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -47.96,
+            "ci95": [
+              -51.19,
+              -44.72
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 0.92,
+          "n": 762,
+          "parse_failures": 456,
+          "parse_failure_rate": 59.84,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -50.13,
+            "ci95": [
+              -53.67,
+              -46.59
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 40.35,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -0.93,
+            "ci95": [
+              -3.27,
+              1.39
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 89.61,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -1.59,
+            "ci95": [
+              -2.96,
+              -0.23
+            ],
+            "kept": true
+          }
+        },
+        "ifeval": {
+          "score": 66.36,
+          "n": 541,
+          "parse_failures": 28,
+          "parse_failure_rate": 5.18,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -14.23,
+            "ci95": [
+              -18.11,
+              -10.54
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 6.25,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -86.25,
+            "ci95": [
+              -89.5,
+              -82.75
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 99.17,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 15.83,
+            "ci95": [
+              11.25,
+              20.42
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "e4b-base": {
+      "label": "Gemma 4 E4B",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 69.11,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "query": {
+          "score": 61.55,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 41.12,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 93.1,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 85.21,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 91.75,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_irrel": {
+          "score": 90.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "e4b-json": {
+      "label": "Gemma 4 E4B JSON (pointing-only)",
+      "parent": "e4b-base",
+      "cells": {
+        "ocr": {
+          "score": 55.98,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -13.13,
+            "ci95": [
+              -16.11,
+              -10.18
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 56.3,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -5.25,
+            "ci95": [
+              -8.27,
+              -2.23
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 36.1,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -5.02,
+            "ci95": [
+              -7.07,
+              -2.98
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 93.1,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": 0.0,
+            "ci95": [
+              -0.99,
+              1.06
+            ],
+            "kept": true
+          }
+        },
+        "ifeval": {
+          "score": 83.36,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -1.85,
+            "ci95": [
+              -4.62,
+              0.92
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 93.5,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": 1.75,
+            "ci95": [
+              -0.25,
+              3.75
+            ],
+            "kept": true
+          }
+        },
+        "bfcl_irrel": {
+          "score": 79.17,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": -10.83,
+            "ci95": [
+              -15.0,
+              -7.08
+            ],
+            "kept": false
+          }
+        }
+      }
+    },
+    "e4b-compact": {
+      "label": "Gemma 4 E4B two-token (pointing-only)",
+      "parent": "e4b-base",
+      "cells": {
+        "ocr": {
+          "score": 0.3,
+          "n": 1000,
+          "parse_failures": 6,
+          "parse_failure_rate": 0.6,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -68.81,
+            "ci95": [
+              -71.4,
+              -66.13
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 8.4,
+          "n": 762,
+          "parse_failures": 74,
+          "parse_failure_rate": 9.71,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -53.15,
+            "ci95": [
+              -56.69,
+              -49.48
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 41.83,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": 0.71,
+            "ci95": [
+              -1.47,
+              2.93
+            ],
+            "kept": true
+          }
+        },
+        "gsm8k": {
+          "score": 92.12,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -0.99,
+            "ci95": [
+              -1.97,
+              0.0
+            ],
+            "kept": true
+          }
+        },
+        "ifeval": {
+          "score": 81.89,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -3.33,
+            "ci95": [
+              -6.47,
+              -0.37
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 58.25,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -33.5,
+            "ci95": [
+              -38.5,
+              -28.75
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 93.75,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 3.75,
+            "ci95": [
+              1.25,
+              6.67
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "q2b-base": {
+      "label": "Qwen3.5-2B",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 78.37,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "query": {
+          "score": 67.72,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 49.08,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 78.77,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 67.1,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 70.0,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_irrel": {
+          "score": 77.92,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "q2b-json": {
+      "label": "Qwen3.5-2B JSON (pointing-only)",
+      "parent": "q2b-base",
+      "cells": {
+        "ocr": {
+          "score": 0.0,
+          "n": 1000,
+          "parse_failures": 4,
+          "parse_failure_rate": 0.4,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -78.37,
+            "ci95": [
+              -80.63,
+              -75.98
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 0.79,
+          "n": 762,
+          "parse_failures": 3,
+          "parse_failure_rate": 0.39,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -66.93,
+            "ci95": [
+              -70.21,
+              -63.52
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 0.01,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -49.07,
+            "ci95": [
+              -52.26,
+              -45.99
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 70.28,
+          "n": 1319,
+          "parse_failures": 4,
+          "parse_failure_rate": 0.3,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -8.49,
+            "ci95": [
+              -11.14,
+              -5.91
+            ],
+            "kept": false
+          }
+        },
+        "ifeval": {
+          "score": 46.21,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -20.89,
+            "ci95": [
+              -25.51,
+              -16.08
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 26.25,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -43.75,
+            "ci95": [
+              -48.75,
+              -38.5
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 96.25,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 18.33,
+            "ci95": [
+              13.75,
+              23.33
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "q2b-compact": {
+      "label": "Qwen3.5-2B two-token (pointing-only)",
+      "parent": "q2b-base",
+      "cells": {
+        "ocr": {
+          "score": 0.0,
+          "n": 1000,
+          "parse_failures": 11,
+          "parse_failure_rate": 1.1,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -78.37,
+            "ci95": [
+              -80.63,
+              -75.98
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 0.66,
+          "n": 762,
+          "parse_failures": 75,
+          "parse_failure_rate": 9.84,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -67.06,
+            "ci95": [
+              -70.34,
+              -63.65
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 0.0,
+          "n": 1000,
+          "parse_failures": 3,
+          "parse_failure_rate": 0.3,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -49.08,
+            "ci95": [
+              -52.27,
+              -46.0
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 1.06,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -77.71,
+            "ci95": [
+              -79.98,
+              -75.44
+            ],
+            "kept": false
+          }
+        },
+        "ifeval": {
+          "score": 12.38,
+          "n": 541,
+          "parse_failures": 86,
+          "parse_failure_rate": 15.9,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -54.71,
+            "ci95": [
+              -59.7,
+              -49.72
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_simple": {
+          "score": 0.0,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -70.0,
+            "ci95": [
+              -74.5,
+              -65.5
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 100.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 22.08,
+            "ci95": [
+              17.08,
+              27.08
+            ],
+            "kept": true
+          }
+        }
+      }
+    },
+    "q9b-base": {
+      "label": "Qwen3.5-9B",
+      "parent": null,
+      "cells": {
+        "ocr": {
+          "score": 83.14,
+          "n": 1000,
+          "parse_failures": 1,
+          "parse_failure_rate": 0.1
+        },
+        "query": {
+          "score": 75.59,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "caption": {
+          "score": 67.31,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "gsm8k": {
+          "score": 95.6,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "ifeval": {
+          "score": 84.66,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_simple": {
+          "score": 93.5,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        },
+        "bfcl_irrel": {
+          "score": 85.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0
+        }
+      }
+    },
+    "q9b-json": {
+      "label": "Qwen3.5-9B JSON (pointing-only)",
+      "parent": "q9b-base",
+      "cells": {
+        "ocr": {
+          "score": 78.19,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -4.95,
+            "ci95": [
+              -7.08,
+              -2.86
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 77.3,
+          "n": 762,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": 1.71,
+            "ci95": [
+              -0.92,
+              4.33
+            ],
+            "kept": true
+          }
+        },
+        "caption": {
+          "score": 86.65,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": 19.33,
+            "ci95": [
+              15.21,
+              23.39
+            ],
+            "kept": true
+          },
+          "display_score": 86.6
+        },
+        "gsm8k": {
+          "score": 95.0,
+          "n": 1319,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -0.61,
+            "ci95": [
+              -1.44,
+              0.3
+            ],
+            "kept": true
+          }
+        },
+        "ifeval": {
+          "score": 85.21,
+          "n": 541,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": 0.55,
+            "ci95": [
+              -2.03,
+              3.14
+            ],
+            "kept": true
+          }
+        },
+        "bfcl_simple": {
+          "score": 88.75,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -4.75,
+            "ci95": [
+              -7.5,
+              -2.0
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 82.92,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": -2.08,
+            "ci95": [
+              -6.67,
+              2.5
+            ],
+            "kept": false
+          }
+        }
+      }
+    },
+    "q9b-compact": {
+      "label": "Qwen3.5-9B two-token (pointing-only)",
+      "parent": "q9b-base",
+      "cells": {
+        "ocr": {
+          "score": 8.37,
+          "n": 1000,
+          "parse_failures": 484,
+          "parse_failure_rate": 48.4,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -74.77,
+            "ci95": [
+              -77.29,
+              -72.2
+            ],
+            "kept": false
+          }
+        },
+        "query": {
+          "score": 2.49,
+          "n": 762,
+          "parse_failures": 297,
+          "parse_failure_rate": 38.98,
+          "drift_vs_parent": {
+            "n": 762,
+            "diff": -73.1,
+            "ci95": [
+              -76.25,
+              -69.82
+            ],
+            "kept": false
+          }
+        },
+        "caption": {
+          "score": 48.18,
+          "n": 1000,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 1000,
+            "diff": -19.13,
+            "ci95": [
+              -24.1,
+              -14.33
+            ],
+            "kept": false
+          }
+        },
+        "gsm8k": {
+          "score": 42.84,
+          "n": 1319,
+          "parse_failures": 58,
+          "parse_failure_rate": 4.4,
+          "drift_vs_parent": {
+            "n": 1319,
+            "diff": -52.77,
+            "ci95": [
+              -55.57,
+              -49.96
+            ],
+            "kept": false
+          }
+        },
+        "ifeval": {
+          "score": 62.85,
+          "n": 541,
+          "parse_failures": 41,
+          "parse_failure_rate": 7.58,
+          "drift_vs_parent": {
+            "n": 541,
+            "diff": -21.81,
+            "ci95": [
+              -26.25,
+              -17.56
+            ],
+            "kept": false
+          },
+          "display_score": 62.8
+        },
+        "bfcl_simple": {
+          "score": 0.5,
+          "n": 400,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 400,
+            "diff": -93.0,
+            "ci95": [
+              -95.5,
+              -90.25
+            ],
+            "kept": false
+          }
+        },
+        "bfcl_irrel": {
+          "score": 100.0,
+          "n": 240,
+          "parse_failures": 0,
+          "parse_failure_rate": 0.0,
+          "drift_vs_parent": {
+            "n": 240,
+            "diff": 15.0,
+            "ci95": [
+              10.83,
+              19.58
+            ],
+            "kept": true
+          }
+        }
+      }
+    }
+  }
+}

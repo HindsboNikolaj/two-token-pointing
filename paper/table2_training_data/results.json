@@ -1,0 +1,74 @@
+{
+  "sets": {
+    "contract-50k/train": {
+      "rows": 49990,
+      "empty": 4993,
+      "nonempty": 44997,
+      "per_source_empty_nonempty": {
+        "pixmo/points": [
+          0,
+          32032
+        ],
+        "refcoco/refcocoplus_unc": [
+          0,
+          3000
+        ],
+        "refcoco/refcoco_unc": [
+          0,
+          3000
+        ],
+        "cocount/train": [
+          0,
+          1879
+        ],
+        "refcoco/refcocog_umd": [
+          0,
+          3000
+        ],
+        "coco2017/unified": [
+          4993,
+          0
+        ],
+        "fsc147/train": [
+          0,
+          2086
+        ]
+      }
+    },
+    "contract-50k/val": {
+      "rows": 5555,
+      "empty": 555,
+      "nonempty": 5000,
+      "per_source_empty_nonempty": {
+        "refcoco/refcocoplus_unc": [
+          0,
+          333
+        ],
+        "refcoco/refcocog_umd": [
+          0,
+          333
+        ],
+        "pixmo/points": [
+          0,
+          3550
+        ],
+        "fsc147/train": [
+          0,
+          245
+        ],
+        "refcoco/refcoco_unc": [
+          0,
+          334
+        ],
+        "coco2017/unified": [
+          555,
+          0
+        ],
+        "cocount/train": [
+          0,
+          205
+        ]
+      }
+    }
+  }
+}

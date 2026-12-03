@@ -1,0 +1,18 @@
+{
+  "pointarena": {
+    "right": 617,
+    "n": 782,
+    "pct": 78.9
+  },
+  "pixmo": {
+    "score_sum": 242.82,
+    "n": 365,
+    "pct": 66.5
+  },
+  "coco_absent": {
+    "said_none": 461,
+    "n": 500,
+    "pct": 92.2
+  },
+  "scored_from": "stored PointArena scores"
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="838" height="218" viewBox="0 0 838 218" role="img" aria-label="The point (291, 611) written as JSON text takes 16 output tokens; written as two coordinate tokens it takes 3.">
+<style>.m{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s{font:14px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.b{font:600 15px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.n{font:700 22px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}.c{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.l{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#57606a}</style>
+<rect width="838" height="218" fill="#ffffff"/>
+<text x="16" y="38" class="b">JSON text</text><text x="16" y="56" class="l">digits inside JSON</text>
+<text x="16" y="108" class="b">Coordinate tokens</text><text x="16" y="126" class="l">one token per axis</text>
+<rect x="196.0" y="26" width="24.0" height="30" rx="4" fill="#e6e9ef"/>
+<text x="208.0" y="46" text-anchor="middle" class="m" fill="#1f2328">[</text>
+<rect x="224.0" y="26" width="31.2" height="30" rx="4" fill="#e6e9ef"/>
+<text x="239.6" y="46" text-anchor="middle" class="m" fill="#1f2328">{&quot;</text>
+<rect x="259.2" y="26" width="57.0" height="30" rx="4" fill="#e6e9ef"/>
+<text x="287.7" y="46" text-anchor="middle" class="m" fill="#1f2328">point</text>
+<rect x="320.2" y="26" width="31.2" height="30" rx="4" fill="#e6e9ef"/>
+<text x="335.8" y="46" text-anchor="middle" class="m" fill="#1f2328">&quot;:</text>
+<rect x="355.4" y="26" width="31.2" height="30" rx="4" fill="#e6e9ef"/>
+<text x="371.0" y="46" text-anchor="middle" class="m" fill="#1f2328">␣[</text>
+<rect x="390.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="402.6" y="46" text-anchor="middle" class="m" fill="#ffffff">2</text>
+<rect x="418.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="430.6" y="46" text-anchor="middle" class="m" fill="#ffffff">9</text>
+<rect x="446.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="458.6" y="46" text-anchor="middle" class="m" fill="#ffffff">1</text>
+<rect x="474.6" y="26" width="24.0" height="30" rx="4" fill="#e6e9ef"/>
+<text x="486.6" y="46" text-anchor="middle" class="m" fill="#1f2328">,</text>
+<rect x="502.6" y="26" width="24.0" height="30" rx="4" fill="#e6e9ef"/>
+<text x="514.6" y="46" text-anchor="middle" class="m" fill="#1f2328">␣</text>
+<rect x="530.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="542.6" y="46" text-anchor="middle" class="m" fill="#ffffff">6</text>
+<rect x="558.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="570.6" y="46" text-anchor="middle" class="m" fill="#ffffff">1</text>
+<rect x="586.6" y="26" width="24.0" height="30" rx="4" fill="#1f6feb"/>
+<text x="598.6" y="46" text-anchor="middle" class="m" fill="#ffffff">1</text>
+<rect x="614.6" y="26" width="31.2" height="30" rx="4" fill="#e6e9ef"/>
+<text x="630.2" y="46" text-anchor="middle" class="m" fill="#1f2328">]}</text>
+<rect x="649.8" y="26" width="24.0" height="30" rx="4" fill="#e6e9ef"/>
+<text x="661.8" y="46" text-anchor="middle" class="m" fill="#1f2328">]</text>
+<rect x="677.8" y="26" width="39.8" height="30" rx="4" fill="#57606a"/>
+<text x="697.7" y="46" text-anchor="middle" class="m" fill="#ffffff">end</text>
+<rect x="196.0" y="96" width="91.4" height="30" rx="4" fill="#1f6feb"/>
+<text x="241.7" y="116" text-anchor="middle" class="m" fill="#ffffff">&lt;loc0291&gt;</text>
+<rect x="291.4" y="96" width="91.4" height="30" rx="4" fill="#1f6feb"/>
+<text x="337.1" y="116" text-anchor="middle" class="m" fill="#ffffff">&lt;loc0611&gt;</text>
+<rect x="386.8" y="96" width="39.8" height="30" rx="4" fill="#57606a"/>
+<text x="406.7" y="116" text-anchor="middle" class="m" fill="#ffffff">end</text>
+<text x="767.6" y="48" text-anchor="end" class="n" fill="#1f2328">16</text><text x="775.6" y="48" class="s">tokens</text>
+<text x="767.6" y="118" text-anchor="end" class="n" fill="#1f6feb">3</text><text x="775.6" y="118" class="s">tokens</text>
+<text x="16" y="160" class="c">Qwen3.5-2B tokenizer, JSON in the form our JSON fine-tune writes: 13 tokens for the point, 3 for brackets and end.</text>
+<text x="16" y="182" class="c">Each further point: 13 tokens as JSON, 2 as coordinate tokens (Table 4). Released models write more (Figure 1).</text>
+<rect x="16" y="197" width="12" height="12" rx="2" fill="#1f6feb"/>
+<text x="34" y="208" class="l">coordinate</text>
+<rect x="126" y="197" width="12" height="12" rx="2" fill="#e6e9ef" stroke="#afb8c1"/>
+<text x="144" y="208" class="l">formatting</text>
+<rect x="236" y="197" width="12" height="12" rx="2" fill="#57606a"/>
+<text x="254" y="208" class="l">end of answer</text>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "Gemma 4 E2B pointing only (gtauA)": {
+    "right": 428,
+    "n": 782,
+    "pct": 54.73
+  },
+  "Gemma 4 E2B + self-replay (gtau)": {
+    "right": 401,
+    "n": 782,
+    "pct": 51.28
+  },
+  "Qwen3.5-2B pointing only (gtauA)": {
+    "right": 532,
+    "n": 782,
+    "pct": 68.03
+  },
+  "Qwen3.5-2B + self-replay (gtau)": {
+    "right": 532,
+    "n": 782,
+    "pct": 68.03
+  },
+  "Gemma 4 E4B pointing only (gtauA)": {
+    "right": 479,
+    "n": 782,
+    "pct": 61.25
+  },
+  "Qwen3.5-9B pointing only (gtauA)": {
+    "right": 613,
+    "n": 782,
+    "pct": 78.39
+  }
+}

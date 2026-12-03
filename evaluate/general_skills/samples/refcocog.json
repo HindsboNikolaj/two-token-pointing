@@ -1,0 +1,4016 @@
+{
+  "dataset": "RefCOCOg",
+  "split": "UMD test",
+  "split_size": 5023,
+  "pool_size": 5021,
+  "sample_size": 1000,
+  "seed": 20261015,
+  "draw": "Sample 1,000 of the 5,021 valid staged referring expressions uniformly after sorting their record keys.",
+  "excluded_coco_ann_ids": [
+    403339,
+    2208325
+  ],
+  "exclusion_reason": "Each excluded annotation has a polygon area larger than its own bounding box (111.2% and 128.8%, respectively).",
+  "items": [
+    {
+      "ref_id": 693,
+      "coco_ann_id": 1967316
+    },
+    {
+      "ref_id": 2188,
+      "coco_ann_id": 100847
+    },
+    {
+      "ref_id": 4995,
+      "coco_ann_id": 180802
+    },
+    {
+      "ref_id": 2581,
+      "coco_ann_id": 1077091
+    },
+    {
+      "ref_id": 4969,
+      "coco_ann_id": 193986
+    },
+    {
+      "ref_id": 2377,
+      "coco_ann_id": 475758
+    },
+    {
+      "ref_id": 2131,
+      "coco_ann_id": 580181
+    },
+    {
+      "ref_id": 1046,
+      "coco_ann_id": 1951758
+    },
+    {
+      "ref_id": 790,
+      "coco_ann_id": 168734
+    },
+    {
+      "ref_id": 4076,
+      "coco_ann_id": 423932
+    },
+    {
+      "ref_id": 1051,
+      "coco_ann_id": 356469
+    },
+    {
+      "ref_id": 4645,
+      "coco_ann_id": 66709
+    },
+    {
+      "ref_id": 1346,
+      "coco_ann_id": 1751329
+    },
+    {
+      "ref_id": 2462,
+      "coco_ann_id": 2000421
+    },
+    {
+      "ref_id": 4614,
+      "coco_ann_id": 1227378
+    },
+    {
+      "ref_id": 1156,
+      "coco_ann_id": 498363
+    },
+    {
+      "ref_id": 2362,
+      "coco_ann_id": 1734053
+    },
+    {
+      "ref_id": 3182,
+      "coco_ann_id": 440294
+    },
+    {
+      "ref_id": 4750,
+      "coco_ann_id": 58748
+    },
+    {
+      "ref_id": 2699,
+      "coco_ann_id": 34410
+    },
+    {
+      "ref_id": 1676,
+      "coco_ann_id": 25620
+    },
+    {
+      "ref_id": 554,
+      "coco_ann_id": 318822
+    },
+    {
+      "ref_id": 4481,
+      "coco_ann_id": 1927365
+    },
+    {
+      "ref_id": 704,
+      "coco_ann_id": 467297
+    },
+    {
+      "ref_id": 4979,
+      "coco_ann_id": 55586
+    },
+    {
+      "ref_id": 138,
+      "coco_ann_id": 596970
+    },
+    {
+      "ref_id": 3388,
+      "coco_ann_id": 2109455
+    },
+    {
+      "ref_id": 520,
+      "coco_ann_id": 2167375
+    },
+    {
+      "ref_id": 2924,
+      "coco_ann_id": 2189482
+    },
+    {
+      "ref_id": 2541,
+      "coco_ann_id": 587649
+    },
+    {
+      "ref_id": 4103,
+      "coco_ann_id": 398656
+    },
+    {
+      "ref_id": 3213,
+      "coco_ann_id": 414600
+    },
+    {
+      "ref_id": 801,
+      "coco_ann_id": 534795
+    },
+    {
+      "ref_id": 4235,
+      "coco_ann_id": 516208
+    },
+    {
+      "ref_id": 3263,
+      "coco_ann_id": 312349
+    },
+    {
+      "ref_id": 1926,
+      "coco_ann_id": 666617
+    },
+    {
+      "ref_id": 327,
+      "coco_ann_id": 323040
+    },
+    {
+      "ref_id": 3992,
+      "coco_ann_id": 1114594
+    },
+    {
+      "ref_id": 1296,
+      "coco_ann_id": 190266
+    },
+    {
+      "ref_id": 4371,
+      "coco_ann_id": 1549513
+    },
+    {
+      "ref_id": 1794,
+      "coco_ann_id": 61818
+    },
+    {
+      "ref_id": 920,
+      "coco_ann_id": 1063894
+    },
+    {
+      "ref_id": 1738,
+      "coco_ann_id": 1973640
+    },
+    {
+      "ref_id": 3695,
+      "coco_ann_id": 504294
+    },
+    {
+      "ref_id": 2759,
+      "coco_ann_id": 581168
+    },
+    {
+      "ref_id": 1475,
+      "coco_ann_id": 487313
+    },
+    {
+      "ref_id": 1018,
+      "coco_ann_id": 458774
+    },
+    {
+      "ref_id": 3949,
+      "coco_ann_id": 438348
+    },
+    {
+      "ref_id": 3977,
+      "coco_ann_id": 599183
+    },
+    {
+      "ref_id": 3288,
+      "coco_ann_id": 112786
+    },
+    {
+      "ref_id": 2384,
+      "coco_ann_id": 2205775
+    },
+    {
+      "ref_id": 1901,
+      "coco_ann_id": 321269
+    },
+    {
+      "ref_id": 4761,
+      "coco_ann_id": 594599
+    },
+    {
+      "ref_id": 3266,
+      "coco_ann_id": 474354
+    },
+    {
+      "ref_id": 1533,
+      "coco_ann_id": 185770
+    },
+    {
+      "ref_id": 1980,
+      "coco_ann_id": 488983
+    },
+    {
+      "ref_id": 3335,
+      "coco_ann_id": 394841
+    },
+    {
+      "ref_id": 2861,
+      "coco_ann_id": 62560
+    },
+    {
+      "ref_id": 4947,
+      "coco_ann_id": 1482227
+    },
+    {
+      "ref_id": 2449,
+      "coco_ann_id": 434498
+    },
+    {
+      "ref_id": 1813,
+      "coco_ann_id": 1711160
+    },
+    {
+      "ref_id": 1171,
+      "coco_ann_id": 2156038
+    },
+    {
+      "ref_id": 2800,
+      "coco_ann_id": 171343
+    },
+    {
+      "ref_id": 1070,
+      "coco_ann_id": 455405
+    },
+    {
+      "ref_id": 1765,
+      "coco_ann_id": 161531
+    },
+    {
+      "ref_id": 2968,
+      "coco_ann_id": 1071198
+    },
+    {
+      "ref_id": 1135,
+      "coco_ann_id": 458591
+    },
+    {
+      "ref_id": 3040,
+      "coco_ann_id": 207079
+    },
+    {
+      "ref_id": 610,
+      "coco_ann_id": 219110
+    },
+    {
+      "ref_id": 3161,
+      "coco_ann_id": 206894
+    },
+    {
+      "ref_id": 2801,
+      "coco_ann_id": 590967
+    },
+    {
+      "ref_id": 3578,
+      "coco_ann_id": 694093
+    },
+    {
+      "ref_id": 2032,
+      "coco_ann_id": 542921
+    },
+    {
+      "ref_id": 3346,
+      "coco_ann_id": 1731838
+    },
+    {
+      "ref_id": 795,
+      "coco_ann_id": 99183
+    },
+    {
+      "ref_id": 2727,
+      "coco_ann_id": 588929
+    },
+    {
+      "ref_id": 3383,
+      "coco_ann_id": 106054
+    },
+    {
+      "ref_id": 3555,
+      "coco_ann_id": 18328
+    },
+    {
+      "ref_id": 1291,
+      "coco_ann_id": 1626669
+    },
+    {
+      "ref_id": 3218,
+      "coco_ann_id": 465967
+    },
+    {
+      "ref_id": 1005,
+      "coco_ann_id": 467503
+    },
+    {
+      "ref_id": 3812,
+      "coco_ann_id": 640622
+    },
+    {
+      "ref_id": 1341,
+      "coco_ann_id": 495622
+    },
+    {
+      "ref_id": 1972,
+      "coco_ann_id": 1152048
+    },
+    {
+      "ref_id": 1090,
+      "coco_ann_id": 114782
+    },
+    {
+      "ref_id": 3536,
+      "coco_ann_id": 590738
+    },
+    {
+      "ref_id": 2926,
+      "coco_ann_id": 1834661
+    },
+    {
+      "ref_id": 1174,
+      "coco_ann_id": 718323
+    },
+    {
+      "ref_id": 4677,
+      "coco_ann_id": 586871
+    },
+    {
+      "ref_id": 2743,
+      "coco_ann_id": 310458
+    },
+    {
+      "ref_id": 162,
+      "coco_ann_id": 514449
+    },
+    {
+      "ref_id": 1607,
+      "coco_ann_id": 131835
+    },
+    {
+      "ref_id": 3510,
+      "coco_ann_id": 421483
+    },
+    {
+      "ref_id": 4524,
+      "coco_ann_id": 425573
+    },
+    {
+      "ref_id": 4082,
+      "coco_ann_id": 103701
+    },
+    {
+      "ref_id": 3457,
+      "coco_ann_id": 458497
+    },
+    {
+      "ref_id": 2004,
+      "coco_ann_id": 1923425
+    },
+    {
+      "ref_id": 2785,
+      "coco_ann_id": 1056031
+    },
+    {
+      "ref_id": 3663,
+      "coco_ann_id": 138422
+    },
+    {
+      "ref_id": 1893,
+      "coco_ann_id": 1959680
+    },
+    {
+      "ref_id": 4541,
+      "coco_ann_id": 630976
+    },
+    {
+      "ref_id": 1400,
+      "coco_ann_id": 257079
+    },
+    {
+      "ref_id": 1605,
+      "coco_ann_id": 535374
+    },
+    {
+      "ref_id": 732,
+      "coco_ann_id": 1734260
+    },
+    {
+      "ref_id": 4756,
+      "coco_ann_id": 1956057
+    },
+    {
+      "ref_id": 1395,
+      "coco_ann_id": 2062061
+    },
+    {
+      "ref_id": 2218,
+      "coco_ann_id": 589382
+    },
+    {
+      "ref_id": 1499,
+      "coco_ann_id": 1063495
+    },
+    {
+      "ref_id": 178,
+      "coco_ann_id": 436358
+    },
+    {
+      "ref_id": 2805,
+      "coco_ann_id": 64370
+    },
+    {
+      "ref_id": 389,
+      "coco_ann_id": 664724
+    },
+    {
+      "ref_id": 735,
+      "coco_ann_id": 339191
+    },
+    {
+      "ref_id": 1222,
+      "coco_ann_id": 1743745
+    },
+    {
+      "ref_id": 1982,
+      "coco_ann_id": 492533
+    },
+    {
+      "ref_id": 4503,
+      "coco_ann_id": 1577142
+    },
+    {
+      "ref_id": 1529,
+      "coco_ann_id": 491012
+    },
+    {
+      "ref_id": 599,
+      "coco_ann_id": 1605138
+    },
+    {
+      "ref_id": 1093,
+      "coco_ann_id": 54817
+    },
+    {
+      "ref_id": 3225,
+      "coco_ann_id": 25446
+    },
+    {
+      "ref_id": 2521,
+      "coco_ann_id": 2015171
+    },
+    {
+      "ref_id": 4273,
+      "coco_ann_id": 212983
+    },
+    {
+      "ref_id": 3637,
+      "coco_ann_id": 468047
+    },
+    {
+      "ref_id": 286,
+      "coco_ann_id": 455431
+    },
+    {
+      "ref_id": 3947,
+      "coco_ann_id": 174102
+    },
+    {
+      "ref_id": 344,
+      "coco_ann_id": 1071706
+    },
+    {
+      "ref_id": 3884,
+      "coco_ann_id": 1790059
+    },
+    {
+      "ref_id": 3757,
+      "coco_ann_id": 490370
+    },
+    {
+      "ref_id": 2650,
+      "coco_ann_id": 545308
+    },
+    {
+      "ref_id": 4213,
+      "coco_ann_id": 1706260
+    },
+    {
+      "ref_id": 57,
+      "coco_ann_id": 515673
+    },
+    {
+      "ref_id": 3923,
+      "coco_ann_id": 593870
+    },
+    {
+      "ref_id": 3075,
+      "coco_ann_id": 50039
+    },
+    {
+      "ref_id": 1028,
+      "coco_ann_id": 1819895
+    },
+    {
+      "ref_id": 4945,
+      "coco_ann_id": 103560
+    },
+    {
+      "ref_id": 4606,
+      "coco_ann_id": 1708154
+    },
+    {
+      "ref_id": 2742,
+      "coco_ann_id": 1942897
+    },
+    {
+      "ref_id": 1087,
+      "coco_ann_id": 1222933
+    },
+    {
+      "ref_id": 910,
+      "coco_ann_id": 69957
+    },
+    {
+      "ref_id": 3724,
+      "coco_ann_id": 1073313
+    },
+    {
+      "ref_id": 4068,
+      "coco_ann_id": 1812069
+    },
+    {
+      "ref_id": 1569,
+      "coco_ann_id": 225269
+    },
+    {
+      "ref_id": 1040,
+      "coco_ann_id": 438207
+    },
+    {
+      "ref_id": 3425,
+      "coco_ann_id": 164245
+    },
+    {
+      "ref_id": 4308,
+      "coco_ann_id": 589184
+    },
+    {
+      "ref_id": 2154,
+      "coco_ann_id": 167857
+    },
+    {
+      "ref_id": 2997,
+      "coco_ann_id": 718377
+    },
+    {
+      "ref_id": 151,
+      "coco_ann_id": 1800041
+    },
+    {
+      "ref_id": 4982,
+      "coco_ann_id": 48786
+    },
+    {
+      "ref_id": 4457,
+      "coco_ann_id": 1097841
+    },
+    {
+      "ref_id": 2405,
+      "coco_ann_id": 446473
+    },
+    {
+      "ref_id": 404,
+      "coco_ann_id": 158172
+    },
+    {
+      "ref_id": 1925,
+      "coco_ann_id": 486980
+    },
+    {
+      "ref_id": 1183,
+      "coco_ann_id": 132041
+    },
+    {
+      "ref_id": 1696,
+      "coco_ann_id": 1066591
+    },
+    {
+      "ref_id": 4312,
+      "coco_ann_id": 1039543
+    },
+    {
+      "ref_id": 2141,
+      "coco_ann_id": 488852
+    },
+    {
+      "ref_id": 1917,
+      "coco_ann_id": 440366
+    },
+    {
+      "ref_id": 3838,
+      "coco_ann_id": 163989
+    },
+    {
+      "ref_id": 1946,
+      "coco_ann_id": 1082281
+    },
+    {
+      "ref_id": 568,
+      "coco_ann_id": 348046
+    },
+    {
+      "ref_id": 4784,
+      "coco_ann_id": 1165551
+    },
+    {
+      "ref_id": 1568,
+      "coco_ann_id": 582689
+    },
+    {
+      "ref_id": 1299,
+      "coco_ann_id": 429920
+    },
+    {
+      "ref_id": 3030,
+      "coco_ann_id": 345803
+    },
+    {
+      "ref_id": 1652,
+      "coco_ann_id": 1398746
+    },
+    {
+      "ref_id": 1294,
+      "coco_ann_id": 200164
+    },
+    {
+      "ref_id": 4164,
+      "coco_ann_id": 1091093
+    },
+    {
+      "ref_id": 3189,
+      "coco_ann_id": 170177
+    },
+    {
+      "ref_id": 323,
+      "coco_ann_id": 1722822
+    },
+    {
+      "ref_id": 4262,
+      "coco_ann_id": 523053
+    },
+    {
+      "ref_id": 767,
+      "coco_ann_id": 97137
+    },
+    {
+      "ref_id": 3654,
+      "coco_ann_id": 1719438
+    },
+    {
+      "ref_id": 243,
+      "coco_ann_id": 458895
+    },
+    {
+      "ref_id": 4416,
+      "coco_ann_id": 596486
+    },
+    {
+      "ref_id": 2244,
+      "coco_ann_id": 1154418
+    },
+    {
+      "ref_id": 4303,
+      "coco_ann_id": 477839
+    },
+    {
+      "ref_id": 3961,
+      "coco_ann_id": 614217
+    },
+    {
+      "ref_id": 1899,
+      "coco_ann_id": 170758
+    },
+    {
+      "ref_id": 1495,
+      "coco_ann_id": 496261
+    },
+    {
+      "ref_id": 237,
+      "coco_ann_id": 1160949
+    },
+    {
+      "ref_id": 2701,
+      "coco_ann_id": 160345
+    },
+    {
+      "ref_id": 2336,
+      "coco_ann_id": 173964
+    },
+    {
+      "ref_id": 1604,
+      "coco_ann_id": 1045565
+    },
+    {
+      "ref_id": 468,
+      "coco_ann_id": 169380
+    },
+    {
+      "ref_id": 2053,
+      "coco_ann_id": 469994
+    },
+    {
+      "ref_id": 345,
+      "coco_ann_id": 710022
+    },
+    {
+      "ref_id": 2990,
+      "coco_ann_id": 598480
+    },
+    {
+      "ref_id": 4188,
+      "coco_ann_id": 592565
+    },
+    {
+      "ref_id": 4767,
+      "coco_ann_id": 550117
+    },
+    {
+      "ref_id": 577,
+      "coco_ann_id": 676127
+    },
+    {
+      "ref_id": 3363,
+      "coco_ann_id": 462026
+    },
+    {
+      "ref_id": 2142,
+      "coco_ann_id": 201372
+    },
+    {
+      "ref_id": 4534,
+      "coco_ann_id": 1049171
+    },
+    {
+      "ref_id": 516,
+      "coco_ann_id": 441743
+    },
+    {
+      "ref_id": 1795,
+      "coco_ann_id": 1237340
+    },
+    {
+      "ref_id": 3640,
+      "coco_ann_id": 422591
+    },
+    {
+      "ref_id": 4420,
+      "coco_ann_id": 588355
+    },
+    {
+      "ref_id": 2480,
+      "coco_ann_id": 1097923
+    },
+    {
+      "ref_id": 2481,
+      "coco_ann_id": 594577
+    },
+    {
+      "ref_id": 4637,
+      "coco_ann_id": 1964198
+    },
+    {
+      "ref_id": 4489,
+      "coco_ann_id": 1820147
+    },
+    {
+      "ref_id": 1668,
+      "coco_ann_id": 504207
+    },
+    {
+      "ref_id": 2487,
+      "coco_ann_id": 226457
+    },
+    {
+      "ref_id": 1730,
+      "coco_ann_id": 350413
+    },
+    {
+      "ref_id": 4760,
+      "coco_ann_id": 669286
+    },
+    {
+      "ref_id": 4808,
+      "coco_ann_id": 1749096
+    },
+    {
+      "ref_id": 4495,
+      "coco_ann_id": 440197
+    },
+    {
+      "ref_id": 2523,
+      "coco_ann_id": 1116408
+    },
+    {
+      "ref_id": 2008,
+      "coco_ann_id": 1909688
+    },
+    {
+      "ref_id": 1264,
+      "coco_ann_id": 370215
+    },
+    {
+      "ref_id": 4898,
+      "coco_ann_id": 2120418
+    },
+    {
+      "ref_id": 2870,
+      "coco_ann_id": 1713284
+    },
+    {
+      "ref_id": 1506,
+      "coco_ann_id": 1928467
+    },
+    {
+      "ref_id": 4190,
+      "coco_ann_id": 56185
+    },
+    {
+      "ref_id": 2518,
+      "coco_ann_id": 1049495
+    },
+    {
+      "ref_id": 1394,
+      "coco_ann_id": 487648
+    },
+    {
+      "ref_id": 3208,
+      "coco_ann_id": 423926
+    },
+    {
+      "ref_id": 4185,
+      "coco_ann_id": 599386
+    },
+    {
+      "ref_id": 4011,
+      "coco_ann_id": 1073582
+    },
+    {
+      "ref_id": 4108,
+      "coco_ann_id": 1186486
+    },
+    {
+      "ref_id": 973,
+      "coco_ann_id": 440327
+    },
+    {
+      "ref_id": 3278,
+      "coco_ann_id": 682072
+    },
+    {
+      "ref_id": 2084,
+      "coco_ann_id": 483416
+    },
+    {
+      "ref_id": 4665,
+      "coco_ann_id": 154049
+    },
+    {
+      "ref_id": 2988,
+      "coco_ann_id": 539346
+    },
+    {
+      "ref_id": 1260,
+      "coco_ann_id": 1940522
+    },
+    {
+      "ref_id": 718,
+      "coco_ann_id": 593639
+    },
+    {
+      "ref_id": 1630,
+      "coco_ann_id": 599595
+    },
+    {
+      "ref_id": 4942,
+      "coco_ann_id": 114036
+    },
+    {
+      "ref_id": 313,
+      "coco_ann_id": 443911
+    },
+    {
+      "ref_id": 2955,
+      "coco_ann_id": 1063226
+    },
+    {
+      "ref_id": 3173,
+      "coco_ann_id": 1184638
+    },
+    {
+      "ref_id": 3413,
+      "coco_ann_id": 531665
+    },
+    {
+      "ref_id": 3194,
+      "coco_ann_id": 274119
+    },
+    {
+      "ref_id": 3185,
+      "coco_ann_id": 490465
+    },
+    {
+      "ref_id": 2707,
+      "coco_ann_id": 2194801
+    },
+    {
+      "ref_id": 895,
+      "coco_ann_id": 1823289
+    },
+    {
+      "ref_id": 241,
+      "coco_ann_id": 1577787
+    },
+    {
+      "ref_id": 194,
+      "coco_ann_id": 2099707
+    },
+    {
+      "ref_id": 3079,
+      "coco_ann_id": 13426
+    },
+    {
+      "ref_id": 1775,
+      "coco_ann_id": 554038
+    },
+    {
+      "ref_id": 480,
+      "coco_ann_id": 61080
+    },
+    {
+      "ref_id": 3605,
+      "coco_ann_id": 1969261
+    },
+    {
+      "ref_id": 3396,
+      "coco_ann_id": 62218
+    },
+    {
+      "ref_id": 1334,
+      "coco_ann_id": 2133184
+    },
+    {
+      "ref_id": 285,
+      "coco_ann_id": 1552619
+    },
+    {
+      "ref_id": 4321,
+      "coco_ann_id": 481947
+    },
+    {
+      "ref_id": 3329,
+      "coco_ann_id": 472313
+    },
+    {
+      "ref_id": 2831,
+      "coco_ann_id": 2227571
+    },
+    {
+      "ref_id": 3722,
+      "coco_ann_id": 443708
+    },
+    {
+      "ref_id": 836,
+      "coco_ann_id": 665799
+    },
+    {
+      "ref_id": 3399,
+      "coco_ann_id": 468510
+    },
+    {
+      "ref_id": 1967,
+      "coco_ann_id": 327242
+    },
+    {
+      "ref_id": 1064,
+      "coco_ann_id": 220551
+    },
+    {
+      "ref_id": 3430,
+      "coco_ann_id": 1654868
+    },
+    {
+      "ref_id": 1719,
+      "coco_ann_id": 342431
+    },
+    {
+      "ref_id": 140,
+      "coco_ann_id": 342491
+    },
+    {
+      "ref_id": 288,
+      "coco_ann_id": 585288
+    },
+    {
+      "ref_id": 4692,
+      "coco_ann_id": 1139697
+    },
+    {
+      "ref_id": 4449,
+      "coco_ann_id": 1403435
+    },
+    {
+      "ref_id": 4687,
+      "coco_ann_id": 477164
+    },
+    {
+      "ref_id": 4269,
+      "coco_ann_id": 574125
+    },
+    {
+      "ref_id": 637,
+      "coco_ann_id": 451458
+    },
+    {
+      "ref_id": 4628,
+      "coco_ann_id": 60011
+    },
+    {
+      "ref_id": 1140,
+      "coco_ann_id": 455739
+    },
+    {
+      "ref_id": 2684,
+      "coco_ann_id": 500358
+    },
+    {
+      "ref_id": 530,
+      "coco_ann_id": 436940
+    },
+    {
+      "ref_id": 1843,
+      "coco_ann_id": 1668327
+    },
+    {
+      "ref_id": 2827,
+      "coco_ann_id": 1161565
+    },
+    {
+      "ref_id": 1129,
+      "coco_ann_id": 172983
+    },
+    {
+      "ref_id": 2186,
+      "coco_ann_id": 1713242
+    },
+    {
+      "ref_id": 2155,
+      "coco_ann_id": 1124505
+    },
+    {
+      "ref_id": 485,
+      "coco_ann_id": 229516
+    },
+    {
+      "ref_id": 2644,
+      "coco_ann_id": 297696
+    },
+    {
+      "ref_id": 3357,
+      "coco_ann_id": 673075
+    },
+    {
+      "ref_id": 1828,
+      "coco_ann_id": 496426
+    },
+    {
+      "ref_id": 289,
+      "coco_ann_id": 2123237
+    },
+    {
+      "ref_id": 2612,
+      "coco_ann_id": 527174
+    },
+    {
+      "ref_id": 1838,
+      "coco_ann_id": 171297
+    },
+    {
+      "ref_id": 3639,
+      "coco_ann_id": 609124
+    },
+    {
+      "ref_id": 3811,
+      "coco_ann_id": 295830
+    },
+    {
+      "ref_id": 2303,
+      "coco_ann_id": 448652
+    },
+    {
+      "ref_id": 2272,
+      "coco_ann_id": 1707551
+    },
+    {
+      "ref_id": 2337,
+      "coco_ann_id": 1907618
+    },
+    {
+      "ref_id": 3522,
+      "coco_ann_id": 194868
+    },
+    {
+      "ref_id": 4548,
+      "coco_ann_id": 567255
+    },
+    {
+      "ref_id": 499,
+      "coco_ann_id": 13749
+    },
+    {
+      "ref_id": 1101,
+      "coco_ann_id": 1049783
+    },
+    {
+      "ref_id": 195,
+      "coco_ann_id": 1155309
+    },
+    {
+      "ref_id": 3038,
+      "coco_ann_id": 1222946
+    },
+    {
+      "ref_id": 429,
+      "coco_ann_id": 238268
+    },
+    {
+      "ref_id": 1758,
+      "coco_ann_id": 2134255
+    },
+    {
+      "ref_id": 1293,
+      "coco_ann_id": 1376024
+    },
+    {
+      "ref_id": 2431,
+      "coco_ann_id": 1041750
+    },
+    {
+      "ref_id": 3191,
+      "coco_ann_id": 161427
+    },
+    {
+      "ref_id": 4887,
+      "coco_ann_id": 61936
+    },
+    {
+      "ref_id": 2597,
+      "coco_ann_id": 375570
+    },
+    {
+      "ref_id": 4121,
+      "coco_ann_id": 517650
+    },
+    {
+      "ref_id": 3475,
+      "coco_ann_id": 1136961
+    },
+    {
+      "ref_id": 1177,
+      "coco_ann_id": 592432
+    },
+    {
+      "ref_id": 2478,
+      "coco_ann_id": 1703263
+    },
+    {
+      "ref_id": 4046,
+      "coco_ann_id": 1116663
+    },
+    {
+      "ref_id": 2495,
+      "coco_ann_id": 488800
+    },
+    {
+      "ref_id": 4846,
+      "coco_ann_id": 155632
+    },
+    {
+      "ref_id": 589,
+      "coco_ann_id": 1798437
+    },
+    {
+      "ref_id": 175,
+      "coco_ann_id": 1075231
+    },
+    {
+      "ref_id": 1219,
+      "coco_ann_id": 1053491
+    },
+    {
+      "ref_id": 1651,
+      "coco_ann_id": 685094
+    },
+    {
+      "ref_id": 4389,
+      "coco_ann_id": 1675305
+    },
+    {
+      "ref_id": 842,
+      "coco_ann_id": 473063
+    },
+    {
+      "ref_id": 3791,
+      "coco_ann_id": 440286
+    },
+    {
+      "ref_id": 4993,
+      "coco_ann_id": 188102
+    },
+    {
+      "ref_id": 3217,
+      "coco_ann_id": 440943
+    },
+    {
+      "ref_id": 1322,
+      "coco_ann_id": 1094330
+    },
+    {
+      "ref_id": 3332,
+      "coco_ann_id": 359697
+    },
+    {
+      "ref_id": 4289,
+      "coco_ann_id": 148727
+    },
+    {
+      "ref_id": 2062,
+      "coco_ann_id": 600700
+    },
+    {
+      "ref_id": 3568,
+      "coco_ann_id": 1714544
+    },
+    {
+      "ref_id": 3904,
+      "coco_ann_id": 213980
+    },
+    {
+      "ref_id": 2052,
+      "coco_ann_id": 588660
+    },
+    {
+      "ref_id": 999,
+      "coco_ann_id": 331333
+    },
+    {
+      "ref_id": 1545,
+      "coco_ann_id": 220134
+    },
+    {
+      "ref_id": 2529,
+      "coco_ann_id": 446096
+    },
+    {
+      "ref_id": 1868,
+      "coco_ann_id": 354928
+    },
+    {
+      "ref_id": 82,
+      "coco_ann_id": 309515
+    },
+    {
+      "ref_id": 2465,
+      "coco_ann_id": 471852
+    },
+    {
+      "ref_id": 26,
+      "coco_ann_id": 433002
+    },
+    {
+      "ref_id": 4217,
+      "coco_ann_id": 177790
+    },
+    {
+      "ref_id": 4806,
+      "coco_ann_id": 1044502
+    },
+    {
+      "ref_id": 4501,
+      "coco_ann_id": 1737054
+    },
+    {
+      "ref_id": 716,
+      "coco_ann_id": 600171
+    },
+    {
+      "ref_id": 927,
+      "coco_ann_id": 205214
+    },
+    {
+      "ref_id": 4781,
+      "coco_ann_id": 599329
+    },
+    {
+      "ref_id": 4567,
+      "coco_ann_id": 1048960
+    },
+    {
+      "ref_id": 55,
+      "coco_ann_id": 1183029
+    },
+    {
+      "ref_id": 3810,
+      "coco_ann_id": 14807
+    },
+    {
+      "ref_id": 2779,
+      "coco_ann_id": 477104
+    },
+    {
+      "ref_id": 1405,
+      "coco_ann_id": 16244
+    },
+    {
+      "ref_id": 694,
+      "coco_ann_id": 462705
+    },
+    {
+      "ref_id": 3023,
+      "coco_ann_id": 2155876
+    },
+    {
+      "ref_id": 3492,
+      "coco_ann_id": 2157631
+    },
+    {
+      "ref_id": 3157,
+      "coco_ann_id": 160832
+    },
+    {
+      "ref_id": 2527,
+      "coco_ann_id": 2158686
+    },
+    {
+      "ref_id": 1210,
+      "coco_ann_id": 174922
+    },
+    {
+      "ref_id": 2659,
+      "coco_ann_id": 501053
+    },
+    {
+      "ref_id": 3012,
+      "coco_ann_id": 1740004
+    },
+    {
+      "ref_id": 4237,
+      "coco_ann_id": 449818
+    },
+    {
+      "ref_id": 3441,
+      "coco_ann_id": 280806
+    },
+    {
+      "ref_id": 3929,
+      "coco_ann_id": 444578
+    },
+    {
+      "ref_id": 850,
+      "coco_ann_id": 199207
+    },
+    {
+      "ref_id": 4874,
+      "coco_ann_id": 491038
+    },
+    {
+      "ref_id": 3582,
+      "coco_ann_id": 1992873
+    },
+    {
+      "ref_id": 3741,
+      "coco_ann_id": 117566
+    },
+    {
+      "ref_id": 184,
+      "coco_ann_id": 1748106
+    },
+    {
+      "ref_id": 1727,
+      "coco_ann_id": 492840
+    },
+    {
+      "ref_id": 3974,
+      "coco_ann_id": 421100
+    },
+    {
+      "ref_id": 4719,
+      "coco_ann_id": 523729
+    },
+    {
+      "ref_id": 1256,
+      "coco_ann_id": 191620
+    },
+    {
+      "ref_id": 571,
+      "coco_ann_id": 177300
+    },
+    {
+      "ref_id": 3631,
+      "coco_ann_id": 1713699
+    },
+    {
+      "ref_id": 899,
+      "coco_ann_id": 190590
+    },
+    {
+      "ref_id": 698,
+      "coco_ann_id": 1892488
+    },
+    {
+      "ref_id": 3939,
+      "coco_ann_id": 2197894
+    },
+    {
+      "ref_id": 1397,
+      "coco_ann_id": 514950
+    },
+    {
+      "ref_id": 1927,
+      "coco_ann_id": 1937812
+    },
+    {
+      "ref_id": 591,
+      "coco_ann_id": 170471
+    },
+    {
+      "ref_id": 2898,
+      "coco_ann_id": 580709
+    },
+    {
+      "ref_id": 244,
+      "coco_ann_id": 532731
+    },
+    {
+      "ref_id": 1263,
+      "coco_ann_id": 74917
+    },
+    {
+      "ref_id": 1236,
+      "coco_ann_id": 27387
+    },
+    {
+      "ref_id": 993,
+      "coco_ann_id": 468083
+    },
+    {
+      "ref_id": 4742,
+      "coco_ann_id": 1113477
+    },
+    {
+      "ref_id": 2676,
+      "coco_ann_id": 1931105
+    },
+    {
+      "ref_id": 4462,
+      "coco_ann_id": 1052672
+    },
+    {
+      "ref_id": 3622,
+      "coco_ann_id": 1197560
+    },
+    {
+      "ref_id": 3227,
+      "coco_ann_id": 521588
+    },
+    {
+      "ref_id": 2573,
+      "coco_ann_id": 694258
+    },
+    {
+      "ref_id": 220,
+      "coco_ann_id": 1132852
+    },
+    {
+      "ref_id": 118,
+      "coco_ann_id": 1911009
+    },
+    {
+      "ref_id": 212,
+      "coco_ann_id": 74165
+    },
+    {
+      "ref_id": 4710,
+      "coco_ann_id": 2007858
+    },
+    {
+      "ref_id": 3171,
+      "coco_ann_id": 517372
+    },
+    {
+      "ref_id": 1649,
+      "coco_ann_id": 2154427
+    },
+    {
+      "ref_id": 4691,
+      "coco_ann_id": 2155177
+    },
+    {
+      "ref_id": 1519,
+      "coco_ann_id": 271428
+    },
+    {
+      "ref_id": 4820,
+      "coco_ann_id": 2157774
+    },
+    {
+      "ref_id": 4863,
+      "coco_ann_id": 662855
+    },
+    {
+      "ref_id": 2605,
+      "coco_ann_id": 387769
+    },
+    {
+      "ref_id": 1931,
+      "coco_ann_id": 211327
+    },
+    {
+      "ref_id": 3624,
+      "coco_ann_id": 1996643
+    },
+    {
+      "ref_id": 3749,
+      "coco_ann_id": 1108363
+    },
+    {
+      "ref_id": 1542,
+      "coco_ann_id": 105761
+    },
+    {
+      "ref_id": 2716,
+      "coco_ann_id": 4695
+    },
+    {
+      "ref_id": 1300,
+      "coco_ann_id": 467429
+    },
+    {
+      "ref_id": 2371,
+      "coco_ann_id": 61709
+    },
+    {
+      "ref_id": 3479,
+      "coco_ann_id": 205481
+    },
+    {
+      "ref_id": 2865,
+      "coco_ann_id": 670576
+    },
+    {
+      "ref_id": 4080,
+      "coco_ann_id": 660835
+    },
+    {
+      "ref_id": 904,
+      "coco_ann_id": 285917
+    },
+    {
+      "ref_id": 3602,
+      "coco_ann_id": 1145868
+    },
+    {
+      "ref_id": 1511,
+      "coco_ann_id": 591594
+    },
+    {
+      "ref_id": 1067,
+      "coco_ann_id": 485662
+    },
+    {
+      "ref_id": 2778,
+      "coco_ann_id": 660646
+    },
+    {
+      "ref_id": 3179,
+      "coco_ann_id": 1057191
+    },
+    {
+      "ref_id": 517,
+      "coco_ann_id": 525438
+    },
+    {
+      "ref_id": 1420,
+      "coco_ann_id": 1086656
+    },
+    {
+      "ref_id": 3009,
+      "coco_ann_id": 1822255
+    },
+    {
+      "ref_id": 4152,
+      "coco_ann_id": 310081
+    },
+    {
+      "ref_id": 3822,
+      "coco_ann_id": 208051
+    },
+    {
+      "ref_id": 4493,
+      "coco_ann_id": 484877
+    },
+    {
+      "ref_id": 3827,
+      "coco_ann_id": 312625
+    },
+    {
+      "ref_id": 3900,
+      "coco_ann_id": 365676
+    },
+    {
+      "ref_id": 3206,
+      "coco_ann_id": 451379
+    },
+    {
+      "ref_id": 2860,
+      "coco_ann_id": 1786069
+    },
+    {
+      "ref_id": 3440,
+      "coco_ann_id": 105794
+    },
+    {
+      "ref_id": 4895,
+      "coco_ann_id": 50112
+    },
+    {
+      "ref_id": 4759,
+      "coco_ann_id": 556658
+    },
+    {
+      "ref_id": 2208,
+      "coco_ann_id": 317331
+    },
+    {
+      "ref_id": 3177,
+      "coco_ann_id": 283400
+    },
+    {
+      "ref_id": 3951,
+      "coco_ann_id": 1043759
+    },
+    {
+      "ref_id": 3,
+      "coco_ann_id": 192943
+    },
+    {
+      "ref_id": 1207,
+      "coco_ann_id": 540584
+    },
+    {
+      "ref_id": 3064,
+      "coco_ann_id": 111831
+    },
+    {
+      "ref_id": 4584,
+      "coco_ann_id": 289428
+    },
+    {
+      "ref_id": 4135,
+      "coco_ann_id": 1943659
+    },
+    {
+      "ref_id": 2864,
+      "coco_ann_id": 1845293
+    },
+    {
+      "ref_id": 4827,
+      "coco_ann_id": 397621
+    },
+    {
+      "ref_id": 3197,
+      "coco_ann_id": 712225
+    },
+    {
+      "ref_id": 3764,
+      "coco_ann_id": 192882
+    },
+    {
+      "ref_id": 4412,
+      "coco_ann_id": 595384
+    },
+    {
+      "ref_id": 3938,
+      "coco_ann_id": 164702
+    },
+    {
+      "ref_id": 4638,
+      "coco_ann_id": 505732
+    },
+    {
+      "ref_id": 1434,
+      "coco_ann_id": 124939
+    },
+    {
+      "ref_id": 3062,
+      "coco_ann_id": 1798560
+    },
+    {
+      "ref_id": 4013,
+      "coco_ann_id": 453278
+    },
+    {
+      "ref_id": 4743,
+      "coco_ann_id": 345680
+    },
+    {
+      "ref_id": 1155,
+      "coco_ann_id": 516131
+    },
+    {
+      "ref_id": 855,
+      "coco_ann_id": 1047033
+    },
+    {
+      "ref_id": 1290,
+      "coco_ann_id": 103480
+    },
+    {
+      "ref_id": 1347,
+      "coco_ann_id": 26743
+    },
+    {
+      "ref_id": 2424,
+      "coco_ann_id": 1608895
+    },
+    {
+      "ref_id": 4063,
+      "coco_ann_id": 1553516
+    },
+    {
+      "ref_id": 4331,
+      "coco_ann_id": 150857
+    },
+    {
+      "ref_id": 155,
+      "coco_ann_id": 1086764
+    },
+    {
+      "ref_id": 262,
+      "coco_ann_id": 1369674
+    },
+    {
+      "ref_id": 864,
+      "coco_ann_id": 1184111
+    },
+    {
+      "ref_id": 4393,
+      "coco_ann_id": 697036
+    },
+    {
+      "ref_id": 1450,
+      "coco_ann_id": 412892
+    },
+    {
+      "ref_id": 3041,
+      "coco_ann_id": 431531
+    },
+    {
+      "ref_id": 3833,
+      "coco_ann_id": 1172877
+    },
+    {
+      "ref_id": 1455,
+      "coco_ann_id": 709421
+    },
+    {
+      "ref_id": 2635,
+      "coco_ann_id": 189072
+    },
+    {
+      "ref_id": 665,
+      "coco_ann_id": 1819814
+    },
+    {
+      "ref_id": 4804,
+      "coco_ann_id": 316251
+    },
+    {
+      "ref_id": 1317,
+      "coco_ann_id": 484373
+    },
+    {
+      "ref_id": 2965,
+      "coco_ann_id": 510900
+    },
+    {
+      "ref_id": 1487,
+      "coco_ann_id": 140985
+    },
+    {
+      "ref_id": 3092,
+      "coco_ann_id": 114589
+    },
+    {
+      "ref_id": 3740,
+      "coco_ann_id": 130180
+    },
+    {
+      "ref_id": 190,
+      "coco_ann_id": 1535176
+    },
+    {
+      "ref_id": 363,
+      "coco_ann_id": 162223
+    },
+    {
+      "ref_id": 225,
+      "coco_ann_id": 318776
+    },
+    {
+      "ref_id": 2235,
+      "coco_ann_id": 588150
+    },
+    {
+      "ref_id": 3786,
+      "coco_ann_id": 532970
+    },
+    {
+      "ref_id": 2108,
+      "coco_ann_id": 1956876
+    },
+    {
+      "ref_id": 4005,
+      "coco_ann_id": 25990
+    },
+    {
+      "ref_id": 399,
+      "coco_ann_id": 496934
+    },
+    {
+      "ref_id": 2589,
+      "coco_ann_id": 58879
+    },
+    {
+      "ref_id": 4015,
+      "coco_ann_id": 447650
+    },
+    {
+      "ref_id": 4738,
+      "coco_ann_id": 501016
+    },
+    {
+      "ref_id": 4531,
+      "coco_ann_id": 1800036
+    },
+    {
+      "ref_id": 2557,
+      "coco_ann_id": 1074263
+    },
+    {
+      "ref_id": 4694,
+      "coco_ann_id": 1746500
+    },
+    {
+      "ref_id": 3865,
+      "coco_ann_id": 441911
+    },
+    {
+      "ref_id": 3338,
+      "coco_ann_id": 1944870
+    },
+    {
+      "ref_id": 408,
+      "coco_ann_id": 299412
+    },
+    {
+      "ref_id": 2376,
+      "coco_ann_id": 337026
+    },
+    {
+      "ref_id": 700,
+      "coco_ann_id": 1907410
+    },
+    {
+      "ref_id": 4478,
+      "coco_ann_id": 295682
+    },
+    {
+      "ref_id": 3638,
+      "coco_ann_id": 593388
+    },
+    {
+      "ref_id": 2298,
+      "coco_ann_id": 500936
+    },
+    {
+      "ref_id": 160,
+      "coco_ann_id": 2156270
+    },
+    {
+      "ref_id": 4735,
+      "coco_ann_id": 589244
+    },
+    {
+      "ref_id": 4740,
+      "coco_ann_id": 52541
+    },
+    {
+      "ref_id": 3723,
+      "coco_ann_id": 114863
+    },
+    {
+      "ref_id": 1480,
+      "coco_ann_id": 1559981
+    },
+    {
+      "ref_id": 4641,
+      "coco_ann_id": 504058
+    },
+    {
+      "ref_id": 2963,
+      "coco_ann_id": 455365
+    },
+    {
+      "ref_id": 793,
+      "coco_ann_id": 199908
+    },
+    {
+      "ref_id": 3855,
+      "coco_ann_id": 582234
+    },
+    {
+      "ref_id": 2880,
+      "coco_ann_id": 1048296
+    },
+    {
+      "ref_id": 4907,
+      "coco_ann_id": 118930
+    },
+    {
+      "ref_id": 2247,
+      "coco_ann_id": 1675239
+    },
+    {
+      "ref_id": 4733,
+      "coco_ann_id": 1738611
+    },
+    {
+      "ref_id": 2561,
+      "coco_ann_id": 1156656
+    },
+    {
+      "ref_id": 4659,
+      "coco_ann_id": 312648
+    },
+    {
+      "ref_id": 1180,
+      "coco_ann_id": 435965
+    },
+    {
+      "ref_id": 3866,
+      "coco_ann_id": 204042
+    },
+    {
+      "ref_id": 584,
+      "coco_ann_id": 177234
+    },
+    {
+      "ref_id": 4358,
+      "coco_ann_id": 482910
+    },
+    {
+      "ref_id": 1080,
+      "coco_ann_id": 483089
+    },
+    {
+      "ref_id": 2814,
+      "coco_ann_id": 1077150
+    },
+    {
+      "ref_id": 4192,
+      "coco_ann_id": 98834
+    },
+    {
+      "ref_id": 455,
+      "coco_ann_id": 2201608
+    },
+    {
+      "ref_id": 4960,
+      "coco_ann_id": 1058748
+    },
+    {
+      "ref_id": 201,
+      "coco_ann_id": 501964
+    },
+    {
+      "ref_id": 1834,
+      "coco_ann_id": 485875
+    },
+    {
+      "ref_id": 3302,
+      "coco_ann_id": 590700
+    },
+    {
+      "ref_id": 950,
+      "coco_ann_id": 100417
+    },
+    {
+      "ref_id": 448,
+      "coco_ann_id": 422276
+    },
+    {
+      "ref_id": 438,
+      "coco_ann_id": 590401
+    },
+    {
+      "ref_id": 2852,
+      "coco_ann_id": 428517
+    },
+    {
+      "ref_id": 2425,
+      "coco_ann_id": 400162
+    },
+    {
+      "ref_id": 1932,
+      "coco_ann_id": 99455
+    },
+    {
+      "ref_id": 1375,
+      "coco_ann_id": 577159
+    },
+    {
+      "ref_id": 3550,
+      "coco_ann_id": 271587
+    },
+    {
+      "ref_id": 1557,
+      "coco_ann_id": 495278
+    },
+    {
+      "ref_id": 45,
+      "coco_ann_id": 196656
+    },
+    {
+      "ref_id": 3010,
+      "coco_ann_id": 127767
+    },
+    {
+      "ref_id": 3032,
+      "coco_ann_id": 558765
+    },
+    {
+      "ref_id": 3845,
+      "coco_ann_id": 482605
+    },
+    {
+      "ref_id": 1587,
+      "coco_ann_id": 507064
+    },
+    {
+      "ref_id": 652,
+      "coco_ann_id": 537861
+    },
+    {
+      "ref_id": 5014,
+      "coco_ann_id": 1155102
+    },
+    {
+      "ref_id": 2830,
+      "coco_ann_id": 506587
+    },
+    {
+      "ref_id": 442,
+      "coco_ann_id": 454684
+    },
+    {
+      "ref_id": 4133,
+      "coco_ann_id": 497400
+    },
+    {
+      "ref_id": 1717,
+      "coco_ann_id": 1821222
+    },
+    {
+      "ref_id": 2621,
+      "coco_ann_id": 2152581
+    },
+    {
+      "ref_id": 3692,
+      "coco_ann_id": 1536840
+    },
+    {
+      "ref_id": 4671,
+      "coco_ann_id": 444591
+    },
+    {
+      "ref_id": 427,
+      "coco_ann_id": 1108526
+    },
+    {
+      "ref_id": 1679,
+      "coco_ann_id": 1208151
+    },
+    {
+      "ref_id": 2747,
+      "coco_ann_id": 108046
+    },
+    {
+      "ref_id": 1945,
+      "coco_ann_id": 449543
+    },
+    {
+      "ref_id": 3514,
+      "coco_ann_id": 1651125
+    },
+    {
+      "ref_id": 4928,
+      "coco_ann_id": 424878
+    },
+    {
+      "ref_id": 79,
+      "coco_ann_id": 465507
+    },
+    {
+      "ref_id": 2130,
+      "coco_ann_id": 583765
+    },
+    {
+      "ref_id": 543,
+      "coco_ann_id": 222620
+    },
+    {
+      "ref_id": 3382,
+      "coco_ann_id": 1067119
+    },
+    {
+      "ref_id": 1879,
+      "coco_ann_id": 384360
+    },
+    {
+      "ref_id": 4093,
+      "coco_ann_id": 2167457
+    },
+    {
+      "ref_id": 3293,
+      "coco_ann_id": 153121
+    },
+    {
+      "ref_id": 1778,
+      "coco_ann_id": 1825835
+    },
+    {
+      "ref_id": 3281,
+      "coco_ann_id": 1242465
+    },
+    {
+      "ref_id": 4067,
+      "coco_ann_id": 1587390
+    },
+    {
+      "ref_id": 580,
+      "coco_ann_id": 1196893
+    },
+    {
+      "ref_id": 350,
+      "coco_ann_id": 313564
+    },
+    {
+      "ref_id": 122,
+      "coco_ann_id": 1710891
+    },
+    {
+      "ref_id": 1754,
+      "coco_ann_id": 468196
+    },
+    {
+      "ref_id": 2074,
+      "coco_ann_id": 320493
+    },
+    {
+      "ref_id": 3648,
+      "coco_ann_id": 350516
+    },
+    {
+      "ref_id": 4644,
+      "coco_ann_id": 2205819
+    },
+    {
+      "ref_id": 1938,
+      "coco_ann_id": 589036
+    },
+    {
+      "ref_id": 2744,
+      "coco_ann_id": 199399
+    },
+    {
+      "ref_id": 2135,
+      "coco_ann_id": 424620
+    },
+    {
+      "ref_id": 2150,
+      "coco_ann_id": 278063
+    },
+    {
+      "ref_id": 4091,
+      "coco_ann_id": 435600
+    },
+    {
+      "ref_id": 1077,
+      "coco_ann_id": 1204326
+    },
+    {
+      "ref_id": 853,
+      "coco_ann_id": 474458
+    },
+    {
+      "ref_id": 2438,
+      "coco_ann_id": 1156514
+    },
+    {
+      "ref_id": 1303,
+      "coco_ann_id": 607299
+    },
+    {
+      "ref_id": 2704,
+      "coco_ann_id": 2220011
+    },
+    {
+      "ref_id": 4025,
+      "coco_ann_id": 1052668
+    },
+    {
+      "ref_id": 4545,
+      "coco_ann_id": 638442
+    },
+    {
+      "ref_id": 3494,
+      "coco_ann_id": 1053575
+    },
+    {
+      "ref_id": 606,
+      "coco_ann_id": 282283
+    },
+    {
+      "ref_id": 4526,
+      "coco_ann_id": 587002
+    },
+    {
+      "ref_id": 2168,
+      "coco_ann_id": 107768
+    },
+    {
+      "ref_id": 4627,
+      "coco_ann_id": 101461
+    },
+    {
+      "ref_id": 497,
+      "coco_ann_id": 598191
+    },
+    {
+      "ref_id": 3205,
+      "coco_ann_id": 464579
+    },
+    {
+      "ref_id": 4239,
+      "coco_ann_id": 1103398
+    },
+    {
+      "ref_id": 2663,
+      "coco_ann_id": 2175602
+    },
+    {
+      "ref_id": 482,
+      "coco_ann_id": 135995
+    },
+    {
+      "ref_id": 5021,
+      "coco_ann_id": 1756963
+    },
+    {
+      "ref_id": 564,
+      "coco_ann_id": 282003
+    },
+    {
+      "ref_id": 3006,
+      "coco_ann_id": 279745
+    },
+    {
+      "ref_id": 3412,
+      "coco_ann_id": 466905
+    },
+    {
+      "ref_id": 1292,
+      "coco_ann_id": 481954
+    },
+    {
+      "ref_id": 814,
+      "coco_ann_id": 662721
+    },
+    {
+      "ref_id": 3484,
+      "coco_ann_id": 211133
+    },
+    {
+      "ref_id": 1846,
+      "coco_ann_id": 446153
+    },
+    {
+      "ref_id": 4183,
+      "coco_ann_id": 212645
+    },
+    {
+      "ref_id": 3508,
+      "coco_ann_id": 522792
+    },
+    {
+      "ref_id": 2294,
+      "coco_ann_id": 122586
+    },
+    {
+      "ref_id": 2850,
+      "coco_ann_id": 285151
+    },
+    {
+      "ref_id": 4783,
+      "coco_ann_id": 572834
+    },
+    {
+      "ref_id": 1301,
+      "coco_ann_id": 188684
+    },
+    {
+      "ref_id": 708,
+      "coco_ann_id": 477357
+    },
+    {
+      "ref_id": 454,
+      "coco_ann_id": 429970
+    },
+    {
+      "ref_id": 489,
+      "coco_ann_id": 193849
+    },
+    {
+      "ref_id": 1007,
+      "coco_ann_id": 1408172
+    },
+    {
+      "ref_id": 4504,
+      "coco_ann_id": 2177128
+    },
+    {
+      "ref_id": 1320,
+      "coco_ann_id": 294659
+    },
+    {
+      "ref_id": 2966,
+      "coco_ann_id": 2139777
+    },
+    {
+      "ref_id": 691,
+      "coco_ann_id": 1539713
+    },
+    {
+      "ref_id": 70,
+      "coco_ann_id": 190398
+    },
+    {
+      "ref_id": 1824,
+      "coco_ann_id": 348258
+    },
+    {
+      "ref_id": 1365,
+      "coco_ann_id": 1779566
+    },
+    {
+      "ref_id": 746,
+      "coco_ann_id": 466842
+    },
+    {
+      "ref_id": 3148,
+      "coco_ann_id": 586994
+    },
+    {
+      "ref_id": 2200,
+      "coco_ann_id": 487781
+    },
+    {
+      "ref_id": 1069,
+      "coco_ann_id": 510019
+    },
+    {
+      "ref_id": 3620,
+      "coco_ann_id": 235245
+    },
+    {
+      "ref_id": 2267,
+      "coco_ann_id": 2177050
+    },
+    {
+      "ref_id": 3531,
+      "coco_ann_id": 592866
+    },
+    {
+      "ref_id": 4826,
+      "coco_ann_id": 466117
+    },
+    {
+      "ref_id": 958,
+      "coco_ann_id": 433
+    },
+    {
+      "ref_id": 4763,
+      "coco_ann_id": 488597
+    },
+    {
+      "ref_id": 1689,
+      "coco_ann_id": 597314
+    },
+    {
+      "ref_id": 3911,
+      "coco_ann_id": 1823189
+    },
+    {
+      "ref_id": 4864,
+      "coco_ann_id": 1073336
+    },
+    {
+      "ref_id": 4350,
+      "coco_ann_id": 469883
+    },
+    {
+      "ref_id": 3678,
+      "coco_ann_id": 647147
+    },
+    {
+      "ref_id": 2953,
+      "coco_ann_id": 2167489
+    },
+    {
+      "ref_id": 3400,
+      "coco_ann_id": 113648
+    },
+    {
+      "ref_id": 823,
+      "coco_ann_id": 457209
+    },
+    {
+      "ref_id": 222,
+      "coco_ann_id": 1579290
+    },
+    {
+      "ref_id": 3815,
+      "coco_ann_id": 195549
+    },
+    {
+      "ref_id": 1089,
+      "coco_ann_id": 57029
+    },
+    {
+      "ref_id": 359,
+      "coco_ann_id": 16493
+    },
+    {
+      "ref_id": 3733,
+      "coco_ann_id": 480832
+    },
+    {
+      "ref_id": 2587,
+      "coco_ann_id": 311723
+    },
+    {
+      "ref_id": 4057,
+      "coco_ann_id": 195203
+    },
+    {
+      "ref_id": 4593,
+      "coco_ann_id": 1077491
+    },
+    {
+      "ref_id": 268,
+      "coco_ann_id": 1816496
+    },
+    {
+      "ref_id": 1959,
+      "coco_ann_id": 1587991
+    },
+    {
+      "ref_id": 3362,
+      "coco_ann_id": 590560
+    },
+    {
+      "ref_id": 312,
+      "coco_ann_id": 486562
+    },
+    {
+      "ref_id": 4921,
+      "coco_ann_id": 323768
+    },
+    {
+      "ref_id": 4006,
+      "coco_ann_id": 2123139
+    },
+    {
+      "ref_id": 113,
+      "coco_ann_id": 62574
+    },
+    {
+      "ref_id": 1934,
+      "coco_ann_id": 148263
+    },
+    {
+      "ref_id": 2771,
+      "coco_ann_id": 184682
+    },
+    {
+      "ref_id": 1259,
+      "coco_ann_id": 662817
+    },
+    {
+      "ref_id": 828,
+      "coco_ann_id": 375001
+    },
+    {
+      "ref_id": 2618,
+      "coco_ann_id": 1623127
+    },
+    {
+      "ref_id": 4129,
+      "coco_ann_id": 391071
+    },
+    {
+      "ref_id": 1672,
+      "coco_ann_id": 1148685
+    },
+    {
+      "ref_id": 1237,
+      "coco_ann_id": 464503
+    },
+    {
+      "ref_id": 3260,
+      "coco_ann_id": 75907
+    },
+    {
+      "ref_id": 349,
+      "coco_ann_id": 1176786
+    },
+    {
+      "ref_id": 1239,
+      "coco_ann_id": 132168
+    },
+    {
+      "ref_id": 2824,
+      "coco_ann_id": 1949482
+    },
+    {
+      "ref_id": 3459,
+      "coco_ann_id": 163002
+    },
+    {
+      "ref_id": 1189,
+      "coco_ann_id": 71863
+    },
+    {
+      "ref_id": 4464,
+      "coco_ann_id": 140368
+    },
+    {
+      "ref_id": 3572,
+      "coco_ann_id": 223721
+    },
+    {
+      "ref_id": 370,
+      "coco_ann_id": 461705
+    },
+    {
+      "ref_id": 2991,
+      "coco_ann_id": 57398
+    },
+    {
+      "ref_id": 3770,
+      "coco_ann_id": 15487
+    },
+    {
+      "ref_id": 2969,
+      "coco_ann_id": 444404
+    },
+    {
+      "ref_id": 4,
+      "coco_ann_id": 197196
+    },
+    {
+      "ref_id": 4795,
+      "coco_ann_id": 445259
+    },
+    {
+      "ref_id": 1163,
+      "coco_ann_id": 458148
+    },
+    {
+      "ref_id": 4791,
+      "coco_ann_id": 556707
+    },
+    {
+      "ref_id": 366,
+      "coco_ann_id": 1186296
+    },
+    {
+      "ref_id": 3628,
+      "coco_ann_id": 458469
+    },
+    {
+      "ref_id": 4958,
+      "coco_ann_id": 1801255
+    },
+    {
+      "ref_id": 2666,
+      "coco_ann_id": 1363505
+    },
+    {
+      "ref_id": 1280,
+      "coco_ann_id": 1076579
+    },
+    {
+      "ref_id": 1496,
+      "coco_ann_id": 174853
+    },
+    {
+      "ref_id": 3389,
+      "coco_ann_id": 150628
+    },
+    {
+      "ref_id": 1229,
+      "coco_ann_id": 119818
+    },
+    {
+      "ref_id": 4261,
+      "coco_ann_id": 2229314
+    },
+    {
+      "ref_id": 643,
+      "coco_ann_id": 448022
+    },
+    {
+      "ref_id": 3505,
+      "coco_ann_id": 637194
+    },
+    {
+      "ref_id": 1892,
+      "coco_ann_id": 458977
+    },
+    {
+      "ref_id": 1804,
+      "coco_ann_id": 1705950
+    },
+    {
+      "ref_id": 2318,
+      "coco_ann_id": 1151249
+    },
+    {
+      "ref_id": 1169,
+      "coco_ann_id": 715268
+    },
+    {
+      "ref_id": 1179,
+      "coco_ann_id": 478339
+    },
+    {
+      "ref_id": 594,
+      "coco_ann_id": 484714
+    },
+    {
+      "ref_id": 2319,
+      "coco_ann_id": 540505
+    },
+    {
+      "ref_id": 2903,
+      "coco_ann_id": 2160150
+    },
+    {
+      "ref_id": 1823,
+      "coco_ann_id": 191281
+    },
+    {
+      "ref_id": 1251,
+      "coco_ann_id": 437050
+    },
+    {
+      "ref_id": 1611,
+      "coco_ann_id": 463898
+    },
+    {
+      "ref_id": 2895,
+      "coco_ann_id": 1238979
+    },
+    {
+      "ref_id": 2092,
+      "coco_ann_id": 308709
+    },
+    {
+      "ref_id": 3843,
+      "coco_ann_id": 354027
+    },
+    {
+      "ref_id": 2404,
+      "coco_ann_id": 1389909
+    },
+    {
+      "ref_id": 2855,
+      "coco_ann_id": 308881
+    },
+    {
+      "ref_id": 4689,
+      "coco_ann_id": 1079850
+    },
+    {
+      "ref_id": 551,
+      "coco_ann_id": 60678
+    },
+    {
+      "ref_id": 3985,
+      "coco_ann_id": 508380
+    },
+    {
+      "ref_id": 3728,
+      "coco_ann_id": 471982
+    },
+    {
+      "ref_id": 2437,
+      "coco_ann_id": 169379
+    },
+    {
+      "ref_id": 4270,
+      "coco_ann_id": 2149268
+    },
+    {
+      "ref_id": 1482,
+      "coco_ann_id": 51969
+    },
+    {
+      "ref_id": 898,
+      "coco_ann_id": 21278
+    },
+    {
+      "ref_id": 4290,
+      "coco_ann_id": 1983779
+    },
+    {
+      "ref_id": 745,
+      "coco_ann_id": 373593
+    },
+    {
+      "ref_id": 3937,
+      "coco_ann_id": 433688
+    },
+    {
+      "ref_id": 2385,
+      "coco_ann_id": 63824
+    },
+    {
+      "ref_id": 1994,
+      "coco_ann_id": 668523
+    },
+    {
+      "ref_id": 304,
+      "coco_ann_id": 157757
+    },
+    {
+      "ref_id": 819,
+      "coco_ann_id": 1949643
+    },
+    {
+      "ref_id": 4915,
+      "coco_ann_id": 1710152
+    },
+    {
+      "ref_id": 152,
+      "coco_ann_id": 179082
+    },
+    {
+      "ref_id": 4538,
+      "coco_ann_id": 441337
+    },
+    {
+      "ref_id": 258,
+      "coco_ann_id": 429839
+    },
+    {
+      "ref_id": 1404,
+      "coco_ann_id": 275661
+    },
+    {
+      "ref_id": 2789,
+      "coco_ann_id": 281696
+    },
+    {
+      "ref_id": 339,
+      "coco_ann_id": 1052914
+    },
+    {
+      "ref_id": 4247,
+      "coco_ann_id": 481154
+    },
+    {
+      "ref_id": 2834,
+      "coco_ann_id": 434719
+    },
+    {
+      "ref_id": 3088,
+      "coco_ann_id": 209249
+    },
+    {
+      "ref_id": 487,
+      "coco_ann_id": 68721
+    },
+    {
+      "ref_id": 3990,
+      "coco_ann_id": 278470
+    },
+    {
+      "ref_id": 4238,
+      "coco_ann_id": 1626286
+    },
+    {
+      "ref_id": 5015,
+      "coco_ann_id": 1251036
+    },
+    {
+      "ref_id": 1503,
+      "coco_ann_id": 1076637
+    },
+    {
+      "ref_id": 2383,
+      "coco_ann_id": 385734
+    },
+    {
+      "ref_id": 4736,
+      "coco_ann_id": 1161433
+    },
+    {
+      "ref_id": 3095,
+      "coco_ann_id": 281665
+    },
+    {
+      "ref_id": 3858,
+      "coco_ann_id": 212752
+    },
+    {
+      "ref_id": 3851,
+      "coco_ann_id": 2153623
+    },
+    {
+      "ref_id": 2116,
+      "coco_ann_id": 451539
+    },
+    {
+      "ref_id": 1188,
+      "coco_ann_id": 461456
+    },
+    {
+      "ref_id": 3135,
+      "coco_ann_id": 503678
+    },
+    {
+      "ref_id": 4647,
+      "coco_ann_id": 2159266
+    },
+    {
+      "ref_id": 3420,
+      "coco_ann_id": 589319
+    },
+    {
+      "ref_id": 3571,
+      "coco_ann_id": 547410
+    },
+    {
+      "ref_id": 150,
+      "coco_ann_id": 444232
+    },
+    {
+      "ref_id": 1637,
+      "coco_ann_id": 356200
+    },
+    {
+      "ref_id": 570,
+      "coco_ann_id": 663793
+    },
+    {
+      "ref_id": 4626,
+      "coco_ann_id": 1088200
+    },
+    {
+      "ref_id": 4151,
+      "coco_ann_id": 424794
+    },
+    {
+      "ref_id": 3256,
+      "coco_ann_id": 1186405
+    },
+    {
+      "ref_id": 4329,
+      "coco_ann_id": 183459
+    },
+    {
+      "ref_id": 4130,
+      "coco_ann_id": 1184965
+    },
+    {
+      "ref_id": 1567,
+      "coco_ann_id": 427259
+    },
+    {
+      "ref_id": 1825,
+      "coco_ann_id": 168783
+    },
+    {
+      "ref_id": 982,
+      "coco_ann_id": 1745302
+    },
+    {
+      "ref_id": 2803,
+      "coco_ann_id": 247554
+    },
+    {
+      "ref_id": 1446,
+      "coco_ann_id": 1076034
+    },
+    {
+      "ref_id": 1683,
+      "coco_ann_id": 227267
+    },
+    {
+      "ref_id": 3983,
+      "coco_ann_id": 215245
+    },
+    {
+      "ref_id": 435,
+      "coco_ann_id": 111564
+    },
+    {
+      "ref_id": 2524,
+      "coco_ann_id": 1103552
+    },
+    {
+      "ref_id": 4975,
+      "coco_ann_id": 222263
+    },
+    {
+      "ref_id": 4883,
+      "coco_ann_id": 464470
+    },
+    {
+      "ref_id": 3591,
+      "coco_ann_id": 526120
+    },
+    {
+      "ref_id": 2454,
+      "coco_ann_id": 1592475
+    },
+    {
+      "ref_id": 3308,
+      "coco_ann_id": 1711744
+    },
+    {
+      "ref_id": 763,
+      "coco_ann_id": 193392
+    },
+    {
+      "ref_id": 1558,
+      "coco_ann_id": 2151942
+    },
+    {
+      "ref_id": 3036,
+      "coco_ann_id": 1745960
+    },
+    {
+      "ref_id": 4232,
+      "coco_ann_id": 2076285
+    },
+    {
+      "ref_id": 2063,
+      "coco_ann_id": 412871
+    },
+    {
+      "ref_id": 1999,
+      "coco_ann_id": 1837795
+    },
+    {
+      "ref_id": 3991,
+      "coco_ann_id": 494568
+    },
+    {
+      "ref_id": 4112,
+      "coco_ann_id": 441969
+    },
+    {
+      "ref_id": 4872,
+      "coco_ann_id": 496604
+    },
+    {
+      "ref_id": 3509,
+      "coco_ann_id": 592353
+    },
+    {
+      "ref_id": 4851,
+      "coco_ann_id": 160739
+    },
+    {
+      "ref_id": 862,
+      "coco_ann_id": 217939
+    },
+    {
+      "ref_id": 4322,
+      "coco_ann_id": 1069106
+    },
+    {
+      "ref_id": 1536,
+      "coco_ann_id": 1045067
+    },
+    {
+      "ref_id": 1539,
+      "coco_ann_id": 588317
+    },
+    {
+      "ref_id": 1560,
+      "coco_ann_id": 1450753
+    },
+    {
+      "ref_id": 406,
+      "coco_ann_id": 619504
+    },
+    {
+      "ref_id": 1194,
+      "coco_ann_id": 475629
+    },
+    {
+      "ref_id": 1626,
+      "coco_ann_id": 168298
+    },
+    {
+      "ref_id": 1030,
+      "coco_ann_id": 114626
+    },
+    {
+      "ref_id": 1650,
+      "coco_ann_id": 1051876
+    },
+    {
+      "ref_id": 3337,
+      "coco_ann_id": 1213137
+    },
+    {
+      "ref_id": 2019,
+      "coco_ann_id": 215874
+    },
+    {
+      "ref_id": 4403,
+      "coco_ann_id": 103819
+    },
+    {
+      "ref_id": 1094,
+      "coco_ann_id": 494962
+    },
+    {
+      "ref_id": 255,
+      "coco_ann_id": 477185
+    },
+    {
+      "ref_id": 1370,
+      "coco_ann_id": 597693
+    },
+    {
+      "ref_id": 4712,
+      "coco_ann_id": 482043
+    },
+    {
+      "ref_id": 4986,
+      "coco_ann_id": 277930
+    },
+    {
+      "ref_id": 303,
+      "coco_ann_id": 63986
+    },
+    {
+      "ref_id": 1367,
+      "coco_ann_id": 14960
+    },
+    {
+      "ref_id": 1432,
+      "coco_ann_id": 167165
+    },
+    {
+      "ref_id": 29,
+      "coco_ann_id": 70023
+    },
+    {
+      "ref_id": 2114,
+      "coco_ann_id": 598274
+    },
+    {
+      "ref_id": 2509,
+      "coco_ann_id": 508835
+    },
+    {
+      "ref_id": 4956,
+      "coco_ann_id": 329748
+    },
+    {
+      "ref_id": 988,
+      "coco_ann_id": 2198468
+    },
+    {
+      "ref_id": 2034,
+      "coco_ann_id": 1731388
+    },
+    {
+      "ref_id": 2477,
+      "coco_ann_id": 465348
+    },
+    {
+      "ref_id": 1695,
+      "coco_ann_id": 1995535
+    },
+    {
+      "ref_id": 2301,
+      "coco_ann_id": 1048531
+    },
+    {
+      "ref_id": 3085,
+      "coco_ann_id": 507614
+    },
+    {
+      "ref_id": 1031,
+      "coco_ann_id": 66549
+    },
+    {
+      "ref_id": 1502,
+      "coco_ann_id": 591333
+    },
+    {
+      "ref_id": 2439,
+      "coco_ann_id": 1683696
+    },
+    {
+      "ref_id": 3118,
+      "coco_ann_id": 1078056
+    },
+    {
+      "ref_id": 484,
+      "coco_ann_id": 447632
+    },
+    {
+      "ref_id": 2665,
+      "coco_ann_id": 1071937
+    },
+    {
+      "ref_id": 3615,
+      "coco_ann_id": 104875
+    },
+    {
+      "ref_id": 4646,
+      "coco_ann_id": 383843
+    },
+    {
+      "ref_id": 2750,
+      "coco_ann_id": 1273822
+    },
+    {
+      "ref_id": 3087,
+      "coco_ann_id": 674282
+    },
+    {
+      "ref_id": 557,
+      "coco_ann_id": 443381
+    },
+    {
+      "ref_id": 4939,
+      "coco_ann_id": 1450515
+    },
+    {
+      "ref_id": 4919,
+      "coco_ann_id": 313545
+    },
+    {
+      "ref_id": 2011,
+      "coco_ann_id": 192276
+    },
+    {
+      "ref_id": 3932,
+      "coco_ann_id": 1823749
+    },
+    {
+      "ref_id": 1935,
+      "coco_ann_id": 2230940
+    },
+    {
+      "ref_id": 3677,
+      "coco_ann_id": 512025
+    },
+    {
+      "ref_id": 2901,
+      "coco_ann_id": 472044
+    },
+    {
+      "ref_id": 4990,
+      "coco_ann_id": 152282
+    },
+    {
+      "ref_id": 2636,
+      "coco_ann_id": 135491
+    },
+    {
+      "ref_id": 2316,
+      "coco_ann_id": 529606
+    },
+    {
+      "ref_id": 4009,
+      "coco_ann_id": 2204991
+    },
+    {
+      "ref_id": 972,
+      "coco_ann_id": 685308
+    },
+    {
+      "ref_id": 2089,
+      "coco_ann_id": 1170487
+    },
+    {
+      "ref_id": 542,
+      "coco_ann_id": 1103807
+    },
+    {
+      "ref_id": 2648,
+      "coco_ann_id": 312656
+    },
+    {
+      "ref_id": 2660,
+      "coco_ann_id": 50907
+    },
+    {
+      "ref_id": 4554,
+      "coco_ann_id": 1864523
+    },
+    {
+      "ref_id": 1847,
+      "coco_ann_id": 599622
+    },
+    {
+      "ref_id": 1491,
+      "coco_ann_id": 499607
+    },
+    {
+      "ref_id": 3253,
+      "coco_ann_id": 148567
+    },
+    {
+      "ref_id": 1143,
+      "coco_ann_id": 597414
+    },
+    {
+      "ref_id": 1513,
+      "coco_ann_id": 433896
+    },
+    {
+      "ref_id": 1832,
+      "coco_ann_id": 449960
+    },
+    {
+      "ref_id": 4815,
+      "coco_ann_id": 1719140
+    },
+    {
+      "ref_id": 1571,
+      "coco_ann_id": 1183201
+    },
+    {
+      "ref_id": 2195,
+      "coco_ann_id": 330610
+    },
+    {
+      "ref_id": 3013,
+      "coco_ann_id": 383531
+    },
+    {
+      "ref_id": 2180,
+      "coco_ann_id": 648619
+    },
+    {
+      "ref_id": 4172,
+      "coco_ann_id": 1072477
+    },
+    {
+      "ref_id": 3662,
+      "coco_ann_id": 471191
+    },
+    {
+      "ref_id": 3084,
+      "coco_ann_id": 374692
+    },
+    {
+      "ref_id": 3956,
+      "coco_ann_id": 536369
+    },
+    {
+      "ref_id": 1478,
+      "coco_ann_id": 2194044
+    },
+    {
+      "ref_id": 477,
+      "coco_ann_id": 1162664
+    },
+    {
+      "ref_id": 4201,
+      "coco_ann_id": 600696
+    },
+    {
+      "ref_id": 3480,
+      "coco_ann_id": 490133
+    },
+    {
+      "ref_id": 2840,
+      "coco_ann_id": 439534
+    },
+    {
+      "ref_id": 1071,
+      "coco_ann_id": 453885
+    },
+    {
+      "ref_id": 3506,
+      "coco_ann_id": 542599
+    },
+    {
+      "ref_id": 1128,
+      "coco_ann_id": 1595854
+    },
+    {
+      "ref_id": 1200,
+      "coco_ann_id": 17641
+    },
+    {
+      "ref_id": 3387,
+      "coco_ann_id": 453600
+    },
+    {
+      "ref_id": 1262,
+      "coco_ann_id": 444459
+    },
+    {
+      "ref_id": 1830,
+      "coco_ann_id": 1040321
+    },
+    {
+      "ref_id": 291,
+      "coco_ann_id": 501146
+    },
+    {
+      "ref_id": 1992,
+      "coco_ann_id": 490305
+    },
+    {
+      "ref_id": 4375,
+      "coco_ann_id": 76710
+    },
+    {
+      "ref_id": 3048,
+      "coco_ann_id": 65510
+    },
+    {
+      "ref_id": 1594,
+      "coco_ann_id": 457555
+    },
+    {
+      "ref_id": 4128,
+      "coco_ann_id": 2192339
+    },
+    {
+      "ref_id": 3439,
+      "coco_ann_id": 447883
+    },
+    {
+      "ref_id": 2802,
+      "coco_ann_id": 390963
+    },
+    {
+      "ref_id": 3670,
+      "coco_ann_id": 594568
+    },
+    {
+      "ref_id": 515,
+      "coco_ann_id": 61834
+    },
+    {
+      "ref_id": 3140,
+      "coco_ann_id": 63652
+    },
+    {
+      "ref_id": 3134,
+      "coco_ann_id": 201652
+    },
+    {
+      "ref_id": 3190,
+      "coco_ann_id": 1092375
+    },
+    {
+      "ref_id": 3483,
+      "coco_ann_id": 171606
+    },
+    {
+      "ref_id": 4039,
+      "coco_ann_id": 2108179
+    },
+    {
+      "ref_id": 4074,
+      "coco_ann_id": 312272
+    },
+    {
+      "ref_id": 1643,
+      "coco_ann_id": 421415
+    },
+    {
+      "ref_id": 2284,
+      "coco_ann_id": 35549
+    },
+    {
+      "ref_id": 3201,
+      "coco_ann_id": 55955
+    },
+    {
+      "ref_id": 4144,
+      "coco_ann_id": 659336
+    },
+    {
+      "ref_id": 3350,
+      "coco_ann_id": 70966
+    },
+    {
+      "ref_id": 2692,
+      "coco_ann_id": 385868
+    },
+    {
+      "ref_id": 2048,
+      "coco_ann_id": 456087
+    },
+    {
+      "ref_id": 1209,
+      "coco_ann_id": 478141
+    },
+    {
+      "ref_id": 946,
+      "coco_ann_id": 2158587
+    },
+    {
+      "ref_id": 3037,
+      "coco_ann_id": 118272
+    },
+    {
+      "ref_id": 3268,
+      "coco_ann_id": 1154779
+    },
+    {
+      "ref_id": 4734,
+      "coco_ann_id": 113013
+    },
+    {
+      "ref_id": 393,
+      "coco_ann_id": 466214
+    },
+    {
+      "ref_id": 3121,
+      "coco_ann_id": 687386
+    },
+    {
+      "ref_id": 3373,
+      "coco_ann_id": 181575
+    },
+    {
+      "ref_id": 4967,
+      "coco_ann_id": 60791
+    },
+    {
+      "ref_id": 1061,
+      "coco_ann_id": 1183837
+    },
+    {
+      "ref_id": 3100,
+      "coco_ann_id": 519116
+    },
+    {
+      "ref_id": 1802,
+      "coco_ann_id": 1766004
+    },
+    {
+      "ref_id": 3434,
+      "coco_ann_id": 191496
+    },
+    {
+      "ref_id": 2102,
+      "coco_ann_id": 451291
+    },
+    {
+      "ref_id": 2261,
+      "coco_ann_id": 112297
+    },
+    {
+      "ref_id": 3486,
+      "coco_ann_id": 160700
+    },
+    {
+      "ref_id": 2260,
+      "coco_ann_id": 1072533
+    },
+    {
+      "ref_id": 87,
+      "coco_ann_id": 203993
+    },
+    {
+      "ref_id": 4122,
+      "coco_ann_id": 51588
+    },
+    {
+      "ref_id": 3359,
+      "coco_ann_id": 1163357
+    },
+    {
+      "ref_id": 860,
+      "coco_ann_id": 344040
+    },
+    {
+      "ref_id": 3975,
+      "coco_ann_id": 385873
+    },
+    {
+      "ref_id": 1401,
+      "coco_ann_id": 595642
+    },
+    {
+      "ref_id": 2820,
+      "coco_ann_id": 361629
+    },
+    {
+      "ref_id": 4339,
+      "coco_ann_id": 355462
+    },
+    {
+      "ref_id": 645,
+      "coco_ann_id": 1866474
+    },
+    {
+      "ref_id": 1195,
+      "coco_ann_id": 1790299
+    },
+    {
+      "ref_id": 3535,
+      "coco_ann_id": 100013
+    },
+    {
+      "ref_id": 4480,
+      "coco_ann_id": 105131
+    },
+    {
+      "ref_id": 4205,
+      "coco_ann_id": 596920
+    },
+    {
+      "ref_id": 4876,
+      "coco_ann_id": 1059644
+    },
+    {
+      "ref_id": 2024,
+      "coco_ann_id": 600798
+    },
+    {
+      "ref_id": 2103,
+      "coco_ann_id": 1538730
+    },
+    {
+      "ref_id": 677,
+      "coco_ann_id": 156741
+    },
+    {
+      "ref_id": 52,
+      "coco_ann_id": 474457
+    },
+    {
+      "ref_id": 2619,
+      "coco_ann_id": 414533
+    },
+    {
+      "ref_id": 2236,
+      "coco_ann_id": 1927062
+    },
+    {
+      "ref_id": 2255,
+      "coco_ann_id": 2207454
+    },
+    {
+      "ref_id": 541,
+      "coco_ann_id": 598911
+    },
+    {
+      "ref_id": 2574,
+      "coco_ann_id": 464250
+    },
+    {
+      "ref_id": 447,
+      "coco_ann_id": 9751
+    },
+    {
+      "ref_id": 733,
+      "coco_ann_id": 1574723
+    },
+    {
+      "ref_id": 1709,
+      "coco_ann_id": 60358
+    },
+    {
+      "ref_id": 1116,
+      "coco_ann_id": 1163460
+    },
+    {
+      "ref_id": 1224,
+      "coco_ann_id": 1074881
+    },
+    {
+      "ref_id": 1790,
+      "coco_ann_id": 1075681
+    },
+    {
+      "ref_id": 3893,
+      "coco_ann_id": 52884
+    },
+    {
+      "ref_id": 11,
+      "coco_ann_id": 119559
+    },
+    {
+      "ref_id": 3234,
+      "coco_ann_id": 582377
+    },
+    {
+      "ref_id": 2929,
+      "coco_ann_id": 1050920
+    },
+    {
+      "ref_id": 4041,
+      "coco_ann_id": 716407
+    },
+    {
+      "ref_id": 3490,
+      "coco_ann_id": 1079955
+    },
+    {
+      "ref_id": 605,
+      "coco_ann_id": 435250
+    },
+    {
+      "ref_id": 2292,
+      "coco_ann_id": 461790
+    },
+    {
+      "ref_id": 3146,
+      "coco_ann_id": 494301
+    },
+    {
+      "ref_id": 3814,
+      "coco_ann_id": 121936
+    },
+    {
+      "ref_id": 4987,
+      "coco_ann_id": 1537630
+    },
+    {
+      "ref_id": 185,
+      "coco_ann_id": 564756
+    },
+    {
+      "ref_id": 3018,
+      "coco_ann_id": 599168
+    },
+    {
+      "ref_id": 1745,
+      "coco_ann_id": 535015
+    },
+    {
+      "ref_id": 56,
+      "coco_ann_id": 650381
+    },
+    {
+      "ref_id": 590,
+      "coco_ann_id": 343511
+    },
+    {
+      "ref_id": 2266,
+      "coco_ann_id": 2161009
+    },
+    {
+      "ref_id": 3071,
+      "coco_ann_id": 192791
+    },
+    {
+      "ref_id": 2784,
+      "coco_ann_id": 1045052
+    },
+    {
+      "ref_id": 2516,
+      "coco_ann_id": 429229
+    },
+    {
+      "ref_id": 1635,
+      "coco_ann_id": 459885
+    },
+    {
+      "ref_id": 4745,
+      "coco_ann_id": 60325
+    },
+    {
+      "ref_id": 3539,
+      "coco_ann_id": 316396
+    },
+    {
+      "ref_id": 1472,
+      "coco_ann_id": 1930939
+    },
+    {
+      "ref_id": 416,
+      "coco_ann_id": 618456
+    },
+    {
+      "ref_id": 765,
+      "coco_ann_id": 398103
+    },
+    {
+      "ref_id": 4697,
+      "coco_ann_id": 189344
+    },
+    {
+      "ref_id": 5010,
+      "coco_ann_id": 8813
+    },
+    {
+      "ref_id": 418,
+      "coco_ann_id": 608966
+    },
+    {
+      "ref_id": 1125,
+      "coco_ann_id": 531423
+    },
+    {
+      "ref_id": 3511,
+      "coco_ann_id": 2155394
+    },
+    {
+      "ref_id": 3516,
+      "coco_ann_id": 483459
+    },
+    {
+      "ref_id": 1466,
+      "coco_ann_id": 589226
+    },
+    {
+      "ref_id": 3110,
+      "coco_ann_id": 280267
+    },
+    {
+      "ref_id": 1172,
+      "coco_ann_id": 599261
+    },
+    {
+      "ref_id": 2705,
+      "coco_ann_id": 134492
+    },
+    {
+      "ref_id": 4070,
+      "coco_ann_id": 1412289
+    },
+    {
+      "ref_id": 444,
+      "coco_ann_id": 1161148
+    },
+    {
+      "ref_id": 1318,
+      "coco_ann_id": 1740787
+    },
+    {
+      "ref_id": 32,
+      "coco_ann_id": 163622
+    },
+    {
+      "ref_id": 1968,
+      "coco_ann_id": 1954972
+    },
+    {
+      "ref_id": 4166,
+      "coco_ann_id": 1053935
+    },
+    {
+      "ref_id": 37,
+      "coco_ann_id": 581477
+    },
+    {
+      "ref_id": 3109,
+      "coco_ann_id": 1225461
+    },
+    {
+      "ref_id": 534,
+      "coco_ann_id": 1711248
+    },
+    {
+      "ref_id": 1175,
+      "coco_ann_id": 370465
+    },
+    {
+      "ref_id": 137,
+      "coco_ann_id": 209830
+    },
+    {
+      "ref_id": 4120,
+      "coco_ann_id": 1536890
+    },
+    {
+      "ref_id": 4917,
+      "coco_ann_id": 1143796
+    },
+    {
+      "ref_id": 4516,
+      "coco_ann_id": 629981
+    },
+    {
+      "ref_id": 4558,
+      "coco_ann_id": 582207
+    },
+    {
+      "ref_id": 3831,
+      "coco_ann_id": 1091268
+    },
+    {
+      "ref_id": 808,
+      "coco_ann_id": 1562656
+    },
+    {
+      "ref_id": 379,
+      "coco_ann_id": 598105
+    },
+    {
+      "ref_id": 1063,
+      "coco_ann_id": 457268
+    },
+    {
+      "ref_id": 4299,
+      "coco_ann_id": 113715
+    },
+    {
+      "ref_id": 2162,
+      "coco_ann_id": 420166
+    },
+    {
+      "ref_id": 2079,
+      "coco_ann_id": 316091
+    },
+    {
+      "ref_id": 1095,
+      "coco_ann_id": 1046057
+    },
+    {
+      "ref_id": 3994,
+      "coco_ann_id": 1767370
+    },
+    {
+      "ref_id": 620,
+      "coco_ann_id": 1578854
+    },
+    {
+      "ref_id": 4911,
+      "coco_ann_id": 504726
+    },
+    {
+      "ref_id": 2642,
+      "coco_ann_id": 111116
+    },
+    {
+      "ref_id": 1134,
+      "coco_ann_id": 486539
+    },
+    {
+      "ref_id": 34,
+      "coco_ann_id": 318587
+    },
+    {
+      "ref_id": 1145,
+      "coco_ann_id": 177527
+    },
+    {
+      "ref_id": 3830,
+      "coco_ann_id": 104556
+    },
+    {
+      "ref_id": 1774,
+      "coco_ann_id": 448135
+    },
+    {
+      "ref_id": 4723,
+      "coco_ann_id": 1940373
+    },
+    {
+      "ref_id": 3403,
+      "coco_ann_id": 435152
+    },
+    {
+      "ref_id": 3734,
+      "coco_ann_id": 365520
+    },
+    {
+      "ref_id": 2951,
+      "coco_ann_id": 586879
+    },
+    {
+      "ref_id": 762,
+      "coco_ann_id": 1966092
+    },
+    {
+      "ref_id": 31,
+      "coco_ann_id": 161014
+    },
+    {
+      "ref_id": 2783,
+      "coco_ann_id": 598856
+    },
+    {
+      "ref_id": 3404,
+      "coco_ann_id": 440033
+    },
+    {
+      "ref_id": 558,
+      "coco_ann_id": 452422
+    },
+    {
+      "ref_id": 3719,
+      "coco_ann_id": 182365
+    },
+    {
+      "ref_id": 3133,
+      "coco_ann_id": 1216646
+    },
+    {
+      "ref_id": 628,
+      "coco_ann_id": 1183952
+    },
+    {
+      "ref_id": 4486,
+      "coco_ann_id": 32375
+    },
+    {
+      "ref_id": 308,
+      "coco_ann_id": 1910235
+    },
+    {
+      "ref_id": 209,
+      "coco_ann_id": 318765
+    },
+    {
+      "ref_id": 2505,
+      "coco_ann_id": 399406
+    },
+    {
+      "ref_id": 3676,
+      "coco_ann_id": 514085
+    },
+    {
+      "ref_id": 1038,
+      "coco_ann_id": 233978
+    }
+  ]
+}

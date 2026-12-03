@@ -1,0 +1,57 @@
+{
+  "q2b": {
+    "raw_text": "<loc0291><loc0611><loc0329><loc0697><loc0492><loc0439><loc0654><loc0469><loc0728><loc0246><loc0825><loc0333><loc0849><loc0238><loc0970><loc0445>",
+    "completion_tokens": 17,
+    "coordinate_tokens": 16,
+    "stop_reason": "stop",
+    "reader_status": "ok",
+    "n_points": 8,
+    "points": [
+      [
+        0.291,
+        0.611
+      ],
+      [
+        0.329,
+        0.697
+      ],
+      [
+        0.492,
+        0.439
+      ],
+      [
+        0.654,
+        0.469
+      ],
+      [
+        0.728,
+        0.246
+      ],
+      [
+        0.825,
+        0.333
+      ],
+      [
+        0.849,
+        0.238
+      ],
+      [
+        0.97,
+        0.445
+      ]
+    ],
+    "coin_per_point": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "coins_found": 8,
+    "all_inside": true,
+    "verdict_lenient_hit": true
+  }
+}

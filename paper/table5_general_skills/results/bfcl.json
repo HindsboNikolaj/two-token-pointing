@@ -1,0 +1,34 @@
+{
+  "model": "Moondream 3.1 (HF moondream/moondream3.1-9B-A2B @ 1da27e6c2d2f9118de14560df456881dc62d91f3)",
+  "simple_python": {
+    "correct": 0,
+    "n": 400,
+    "pct": 0.0,
+    "parse_failures": 400,
+    "transport_errors": 0,
+    "finish_length": 0
+  },
+  "irrelevance": {
+    "correct": 240,
+    "n": 240,
+    "pct": 100.0,
+    "parse_failures": 0,
+    "transport_errors": 0,
+    "finish_length": 3
+  },
+  "protocol": "BFCL call and no-call sets. Tool calls is the mean of both set accuracies.",
+  "reported_plain_text_call_reading": {
+    "simple_python": {
+      "json_parsable": 369,
+      "would_pass": 210,
+      "n": 400
+    },
+    "irrelevance": {
+      "n": 240,
+      "json_call": 137,
+      "json_empty_list": 28,
+      "not_json": 75,
+      "would_be_right": 103
+    }
+  }
+}
