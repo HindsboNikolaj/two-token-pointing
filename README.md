@@ -25,7 +25,7 @@ Any vision-language model that already points. Most current generalists locate o
 - LoRA support in Hugging Face `transformers` / `peft`
 - a chat template (the prompt is always `point: <target>`)
 
-**If your model uses another scale** (0–1, 0–100 or pixels), you may need a different conversion. Converting the training targets to the 0–1000 grid is the simplest option; the adapter then also learns the rescaling. Pixel coordinates are unlikely in 2026 models, but if yours uses them, work out how its pixels map to the grid first (image resizing and padding change it). We have not tested these cases.
+**If your model uses another scale** (0–1, 0–100 or pixels), you may need a different conversion.
 
 ## Set up
 
