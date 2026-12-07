@@ -1,5 +1,7 @@
 # Two-token pointing
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06627-b31b1b.svg)](https://arxiv.org/abs/2612.06627)
+
 Code and stored results for *Low-Cost Post-Training for Faster Pointing in Generalist VLMs*.
 
 **Authors:** Nikolaj Hindsbo, Tony Lei, Sina Ehsani, Bhanu Pallakonda, Dakshi Goel, Prag Mishra  
