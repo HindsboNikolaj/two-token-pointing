@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "two-token-pointing: code for Low-Cost Post-Training for Faster Pointing in Generalist VLMs"
+type: software
+license: MIT
+repository-code: "https://github.com/HindsboNikolaj/two-token-pointing"
+authors:
+  - family-names: Hindsbo
+    given-names: Nikolaj
+    affiliation: Armada
+  - family-names: Lei
+    given-names: Tony
+    affiliation: Armada
+  - family-names: Ehsani
+    given-names: Sina
+    affiliation: Armada
+  - family-names: Pallakonda
+    given-names: Bhanu
+    affiliation: Armada
+  - family-names: Goel
+    given-names: Dakshi
+    affiliation: Armada
+  - family-names: Mishra
+    given-names: Prag
+    affiliation: Armada
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2612.06627"
+    description: "arXiv abstract page"
+preferred-citation:
+  type: article
+  title: "Low-Cost Post-Training for Faster Pointing in Generalist VLMs"
+  authors:
+    - family-names: Hindsbo
+      given-names: Nikolaj
+    - family-names: Lei
+      given-names: Tony
+    - family-names: Ehsani
+      given-names: Sina
+    - family-names: Pallakonda
+      given-names: Bhanu
+    - family-names: Goel
+      given-names: Dakshi
+    - family-names: Mishra
+      given-names: Prag
+  journal: "arXiv preprint arXiv:2612.06627"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.06627"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.06627"
+      description: "arXiv preprint"
